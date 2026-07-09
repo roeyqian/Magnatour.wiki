@@ -1,0 +1,1 @@
+**Copyright © 2026 Roey Qian. Licensed under GPL-v3.**
