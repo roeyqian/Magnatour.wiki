@@ -8,7 +8,7 @@
 
 `矿石大陆` 的矿层被明确分成了三段。上层石层会密集生成煤、铁、铜、金、青金石、红石、绿宝石与钻石；中层深板岩区域则对应整套深层矿石变种；最下方的下界岩层中还混入了下界石英 、下界金矿 与 远古残骸 。是一个真正的“矿工的天堂”。
 
-<img width="720" alt="ore_continent" src="https://github.com/user-attachments/assets/efdc7c1a-e2c6-4ee6-8b8f-7ca0530364a9" />
+<img width="720"  alt="ore_continent"  src="image/world/ore_continent.png" />
 
 ## 矿石大陆 - 结构介绍
 
@@ -20,7 +20,7 @@
 
 玩家在 `钻石城` 能获取 `矿石核心` 与 `苍穹远蓝` ，一个是合成部分超凡物品的核心材料，一个是开启寰宇线的六色钥匙之一。
 
-<img width="720" alt="diamond_city" src="https://github.com/user-attachments/assets/74f42389-66cc-4eb6-8987-1ba8bf956917" />
+<img width="720"  alt="diamond_city"  src="image/world/diamond_city.png" />
 
 # Magnatour
 
@@ -32,7 +32,7 @@ The `Ore Continent` dimension contains only a single biome, also called `Ore Con
 
 The ore layers of `Ore Continent` are clearly divided into three tiers. The upper stone layer densely generates coal, iron, copper, gold, lapis lazuli, redstone, emerald, and diamond; the middle deepslate region corresponds to the full set of deep ore variants; and the lowest netherrack layer is also mixed with nether quartz, nether gold ore, and ancient debris. It is truly a "miner's paradise."
 
-<img width="720" alt="ore_continent" src="https://github.com/user-attachments/assets/efdc7c1a-e2c6-4ee6-8b8f-7ca0530364a9" />
+<img width="720"  alt="ore_continent"  src="image/world/ore_continent.png" />
 
 ## Ore Continent - Structure Introduction
 
@@ -44,7 +44,7 @@ The defensive system of `Diamond City` mainly relies on `Obsidian Golems`. When 
 
 In `Diamond City`, players can obtain `Ore Core` and `Skyfar Azure`. One is a core material for crafting certain Supreme items, while the other is one of the six colored keys that opens the Universe route.
 
-<img width="720" alt="diamond_city" src="https://github.com/user-attachments/assets/74f42389-66cc-4eb6-8987-1ba8bf956917" />
+<img width="720"  alt="diamond_city"  src="image/world/diamond_city.png" />
 
 # 偉大な旅
 
@@ -56,7 +56,7 @@ In `Diamond City`, players can obtain `Ore Core` and `Skyfar Azure`. One is a co
 
 `鉱石大陸` の鉱石層は明確に 3 段階に分かれています。上層の石層には石炭、鉄、銅、金、ラピスラズリ、レッドストーン、エメラルド、ダイヤモンドが密集して生成され、中層の深層岩地帯には一式の深層鉱石変種が対応し、最下層のネザーラック層にはネザークォーツ、ネザー金鉱石、そして古代の残骸まで混ざっています。まさに「鉱夫の楽園」と呼べる場所です。
 
-<img width="720" alt="ore_continent" src="https://github.com/user-attachments/assets/efdc7c1a-e2c6-4ee6-8b8f-7ca0530364a9" />
+<img width="720"  alt="ore_continent"  src="image/world/ore_continent.png" />
 
 ## 鉱石大陸 - 構造物紹介
 
@@ -68,7 +68,7 @@ In `Diamond City`, players can obtain `Ore Core` and `Skyfar Azure`. One is a co
 
 プレイヤーは `ダイヤモンドシティ` で `鉱石コア` と `蒼穹の遠藍` を入手できます。前者は一部の Supreme アイテムを合成するための中核素材であり、後者は Universe ルートを開く六色の鍵のひとつです。
 
-<img width="720" alt="diamond_city" src="https://github.com/user-attachments/assets/74f42389-66cc-4eb6-8987-1ba8bf956917" />
+<img width="720"  alt="diamond_city"  src="image/world/diamond_city.png" />
 
 # Magnoruta
 
@@ -80,7 +80,7 @@ La dimensión `Continente de Mineral` contiene un solo bioma, también llamado `
 
 Las capas minerales del `Continente de Mineral` están divididas claramente en tres niveles. La capa superior de piedra genera de forma densa carbón, hierro, cobre, oro, lapislázuli, redstone, esmeralda y diamante; la zona intermedia de pizarra profunda corresponde al conjunto completo de variantes de minerales profundos; y en la capa inferior de netherrack también se mezclan cuarzo del Nether, mineral de oro del Nether y escombros ancestrales. Es un auténtico "paraíso para los mineros".
 
-<img width="720" alt="ore_continent" src="https://github.com/user-attachments/assets/efdc7c1a-e2c6-4ee6-8b8f-7ca0530364a9" />
+<img width="720"  alt="ore_continent"  src="image/world/ore_continent.png" />
 
 ## Continente de Mineral - Introducción de estructuras
 
@@ -92,4 +92,4 @@ El sistema defensivo de `Ciudad Diamante` depende principalmente de los `Gólems
 
 En `Ciudad Diamante`, los jugadores pueden obtener `Núcleo de Mineral` y `Azul Celeste Lejano`. Uno es un material central para fabricar ciertos objetos Supreme, y el otro es una de las seis llaves de color que abren la línea Universe.
 
-<img width="720" alt="diamond_city" src="https://github.com/user-attachments/assets/74f42389-66cc-4eb6-8987-1ba8bf956917" />
+<img width="720"  alt="diamond_city"  src="image/world/diamond_city.png" />

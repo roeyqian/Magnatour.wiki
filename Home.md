@@ -1,6 +1,6 @@
 # 伟大旅行
 
-<img width="224" height="224" align="right" alt="icon" src="https://github.com/user-attachments/assets/80244eef-5098-416c-8dcb-879c4124219c" />
+<img width="224" align="right" alt="icon" src="image/icon.png" />
 
 ### 模组简介
 
@@ -11,7 +11,7 @@
 
 ### 内容总览
 
-<img width="32" height="32" align="left" alt="itemblock" src="https://github.com/user-attachments/assets/a899b74a-824d-42fd-8388-1897a9c1bddb" />
+<img width="32" align="left" alt="itemBlock"  src="image/blockItem.png" />
 
 **物品与方块**
 
@@ -24,7 +24,7 @@
 
 > 这四个标签页对应模组当前的主要内容分类。
 
-<img width="32" height="32" align="left" alt="world" src="https://github.com/user-attachments/assets/2f4b0958-0437-4c18-96b2-c798f89b302f" />
+<img width="32" align="left" alt="world" src="image/world.png" />
 
 **世界生成**
 
@@ -33,7 +33,7 @@
 | [丰收大陆](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | 小麦平原、西瓜丛林、南瓜峡谷、大湖、湖心岛 | 黄金钟楼 |
 | [矿石大陆](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 矿石大陆 | 钻石城 |
 
-<img width="32" height="32" align="left" alt="mob" src="https://github.com/user-attachments/assets/2ec9f280-c336-44b3-8024-ac3f8e4f8acb" />
+<img width="32" align="left" alt="mob" src="image/mob.png" />
 
 **生物与召唤**
 
@@ -52,7 +52,7 @@
 
 # Magnatour
 
-<img width="224" height="224" align="right" alt="icon" src="https://github.com/user-attachments/assets/80244eef-5098-416c-8dcb-879c4124219c" />
+<img width="224" height="224" align="right" alt="icon" src="image/icon.png" />
 
 ### Mod Introduction
 
@@ -63,7 +63,7 @@
 
 ### Content Overview
 
-<img width="32" height="32" align="left" alt="itemblock" src="https://github.com/user-attachments/assets/a899b74a-824d-42fd-8388-1897a9c1bddb" />
+<img width="32" height="32" align="left" alt="itemBlock" src="image/blockItem.png" />
 
 **Items and Blocks**
 
@@ -76,7 +76,7 @@ The mod registers four separate creative tabs:
 
 > These four tabs correspond to the mod's current main content categories.
 
-<img width="32" height="32" align="left" alt="world" src="https://github.com/user-attachments/assets/2f4b0958-0437-4c18-96b2-c798f89b302f" />
+<img width="32" height="32" align="left" alt="world" src="image/world.png" />
 
 **World Generation**
 
@@ -85,7 +85,7 @@ The mod registers four separate creative tabs:
 | [Harvest Continent](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | Wheat Plains, Watermelon Jungle, Pumpkin Canyon, Great Lake, Lake Isle | Golden Clock Tower |
 | [Ore Continent](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Ore Continent | Diamond City |
 
-<img width="32" height="32" align="left" alt="mob" src="https://github.com/user-attachments/assets/2ec9f280-c336-44b3-8024-ac3f8e4f8acb" />
+<img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 
 **Creatures and Summoning**
 
@@ -104,7 +104,7 @@ Current mob overview:
 
 # 偉大な旅
 
-<img width="224" height="224" align="right" alt="icon" src="https://github.com/user-attachments/assets/80244eef-5098-416c-8dcb-879c4124219c" />
+<img width="224" height="224" align="right" alt="icon" src="image/icon.png" />
 
 ### モッド紹介
 
@@ -115,7 +115,7 @@ Current mob overview:
 
 ### コンテンツ概要
 
-<img width="32" height="32" align="left" alt="itemblock" src="https://github.com/user-attachments/assets/a899b74a-824d-42fd-8388-1897a9c1bddb" />
+<img width="32" height="32" align="left" alt="itemBlock" src="image/blockItem.png" />
 
 **アイテムとブロック**
 
@@ -128,7 +128,7 @@ Current mob overview:
 
 > この 4 つのタブは、現在の MOD の主要なコンテンツ分類に対応しています。
 
-<img width="32" height="32" align="left" alt="world" src="https://github.com/user-attachments/assets/2f4b0958-0437-4c18-96b2-c798f89b302f" />
+<img width="32" height="32" align="left" alt="world" src="image/world.png" />
 
 **ワールド生成**
 
@@ -137,7 +137,7 @@ Current mob overview:
 | [収穫大陸](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | 小麦平原、スイカジャングル、カボチャ峡谷、大湖、湖心島 | 黄金の鐘楼 |
 | [鉱石大陸](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 鉱石大陸 | ダイヤモンドシティ |
 
-<img width="32" height="32" align="left" alt="mob" src="https://github.com/user-attachments/assets/2ec9f280-c336-44b3-8024-ac3f8e4f8acb" />
+<img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 
 **生物と召喚**
 
@@ -156,7 +156,7 @@ Current mob overview:
 
 # Magnoruta
 
-<img width="224" height="224" align="right" alt="icon" src="https://github.com/user-attachments/assets/80244eef-5098-416c-8dcb-879c4124219c" />
+<img width="224" height="224" align="right" alt="icon" src="image/icon.png" />
 
 ### Introducción del mod
 
@@ -167,7 +167,7 @@ Current mob overview:
 
 ### Resumen del contenido
 
-<img width="32" height="32" align="left" alt="itemblock" src="https://github.com/user-attachments/assets/a899b74a-824d-42fd-8388-1897a9c1bddb" />
+<img width="32" height="32" align="left" alt="itemBlock" src="image/blockItem.png" />
 
 **Objetos y bloques**
 
@@ -180,7 +180,7 @@ El mod registra cuatro pestañas creativas independientes:
 
 > Estas cuatro pestañas corresponden a las principales categorías de contenido actuales del mod.
 
-<img width="32" height="32" align="left" alt="world" src="https://github.com/user-attachments/assets/2f4b0958-0437-4c18-96b2-c798f89b302f" />
+<img width="32" height="32" align="left" alt="world" src="image/world.png" />
 
 **Generación del mundo**
 
@@ -189,7 +189,7 @@ El mod registra cuatro pestañas creativas independientes:
 | [Continente de la Cosecha](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | Llanuras de Trigo, Jungla de Sandías, Cañón de Calabazas, Gran Lago, Isla del Lago | Torre del Reloj Dorada |
 | [Continente de Mineral](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Continente de Mineral | Ciudad Diamante |
 
-<img width="32" height="32" align="left" alt="mob" src="https://github.com/user-attachments/assets/2ec9f280-c336-44b3-8024-ac3f8e4f8acb" />
+<img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 
 **Criaturas y invocación**
 
