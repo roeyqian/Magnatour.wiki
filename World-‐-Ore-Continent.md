@@ -6,13 +6,13 @@
 
 ### 矿石陆地
 
-`矿石陆地` 是矿石大陆开阔、平坦的主体群系。它保留了直接开采整层矿物的体验，适合快速获取各类常规与深层矿石。
+`矿石陆地` 是矿石大陆中最开阔、最接近传统“矿物平原”印象的主体群系。平坦的地表让人能够一眼望见远处延伸的矿层，也让这片大陆的核心主题变得格外直接：这里没有刻意掩藏的财富，向下挖掘便能触及一层层堆叠起来的资源。它比矿石森林更安静、更便于大规模开采，是玩家初入矿石大陆后最适合建立采矿据点的地区。
 
 <img width="720" alt="ore_land" src="image/world/ore_land.png" />
 
 ### 矿石森林
 
-`矿石森林` 是以矿物树为特色的群系。煤、铁、铜、金、青金石、红石、绿宝石、钻石与下界石英会分别形成树干与树冠均由对应矿物构成的矿石树；`幸运镇` 也仅在此生成。
+`矿石森林` 把矿物大陆中原本只存在于地下的财富推到了地表。煤、铁、铜、金、青金石、红石、绿宝石、钻石与下界石英各自形成矿石树，树干与树冠都由对应的矿物构成，远望时像是一片被资源本身取代的奇异森林。它比矿石陆地更繁复、更具探索感，同时也是 `幸运镇` 唯一会出现的群系。
 
 <img width="720" alt="ore_forest" src="image/world/ore_forest.png" />
 
@@ -20,13 +20,13 @@
 
 ### 钻石城
 
-`钻石城` 是矿石大陆的核心战利品结构。城内及周边会持续补充 `黑曜石傀儡` 守卫；玩家可在其中取得 `矿石核心` 与 `苍穹远蓝`。
+`钻石城` 是矿石大陆中最核心的专属结构，也是玩家进入这片维度后最明确的探索目标。它的守备体系主要依赖 `黑曜石傀儡`：结构初次生成时已有守卫驻守，而当玩家靠近后，城内与周边还会继续补充刷新，使这座城市始终维持着沉重而直接的近战压迫感。玩家可在此取得 `矿石核心` 与 `苍穹远蓝`，一个用于超凡线的后续合成，另一个则是开启寰宇路线的六色钥匙之一。
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 
 ### 幸运镇
 
-`幸运镇` 是生成于 `矿石森林` 的大型聚落。它以拼图结构生成道路、房屋、农田与村民区域；在玩家附近时，系统会缓慢补充镇内人口与牲畜，目标最多为 `16` 名村民及 `16` 只绵羊、猪、鸡或牛。
+`幸运镇` 是隐藏在 `矿石森林` 深处的大型聚落。它由道路、房屋、农田与村民区域自然拼接而成，在周围遍布矿石树的环境中显得格外有人烟气息。只要玩家仍在附近活动，镇中的村民与牲畜便会被缓慢补充，直到重新形成稳定的居民与牧畜规模；它不像钻石城那样以战斗与战利品为中心，更像是矿物荒原中一处能够暂时停下脚步的生活据点。
 
 <img width="720" alt="town_of_fortune" src="image/world/town_of_fortune.png" />
 
@@ -38,13 +38,13 @@ Ore Continent now consists of two large biomes. Its three dense resource layers 
 
 ### Ore Land
 
-`Ore Land` is the broad, flat main biome of Ore Continent. It preserves the direct experience of mining through enormous mineral layers and is ideal for quickly collecting common and deepslate ores.
+`Ore Land` is the broadest biome in Ore Continent and the one closest to the familiar image of a mineral plain. Its flat surface makes the distant layers easy to read, and gives the dimension's central idea a direct form: wealth is not carefully hidden here—digging down leads straight into resource upon resource. Quieter and easier to mine on a large scale than Ore Forest, it is the most natural place to establish an early mining outpost.
 
 <img width="720" alt="ore_land" src="image/world/ore_land.png" />
 
 ### Ore Forest
 
-`Ore Forest` is defined by mineral trees. Coal, iron, copper, gold, lapis, redstone, emerald, diamond, and nether quartz each form trees whose trunks and canopies use their matching mineral blocks. `Town of Fortune` generates only here.
+`Ore Forest` pulls the wealth usually buried underground up onto the surface. Coal, iron, copper, gold, lapis, redstone, emerald, diamond, and nether quartz each form mineral trees whose trunks and canopies use their matching blocks, making the horizon resemble a forest replaced by resources themselves. It is denser and more exploratory than Ore Land, and it is the only biome in which `Town of Fortune` can appear.
 
 <img width="720" alt="ore_forest" src="image/world/ore_forest.png" />
 
@@ -52,13 +52,13 @@ Ore Continent now consists of two large biomes. Its three dense resource layers 
 
 ### Diamond City
 
-`Diamond City` is Ore Continent's core loot structure. `Obsidian Golem` defenders are continually replenished in and around the city; players can obtain `Ore Core` and `Skyfar Azure` there.
+`Diamond City` is the most central exclusive structure in Ore Continent and the clearest exploration objective after entering the dimension. Its defense relies on `Obsidian Golems`: guards are present when the structure first generates, and more are replenished in and around the city as players approach, keeping the whole place under a heavy, direct melee pressure. Players can obtain `Ore Core` and `Skyfar Azure` here—one a key material for later Supreme crafting, the other one of the six colored keys to the Universe route.
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 
 ### Town of Fortune
 
-`Town of Fortune` is a large settlement generated in `Ore Forest`. Its jigsaw-built roads, houses, farmland, and villager areas are slowly repopulated while players are nearby, up to `16` villagers and `16` livestock—sheep, pigs, chickens, or cows.
+`Town of Fortune` is a large settlement hidden in the depths of `Ore Forest`. Roads, houses, farmland, and villager areas join together naturally, giving it an unusual sense of everyday life amid the surrounding mineral trees. While players remain nearby, its villagers and livestock are slowly replenished until the settlement regains a stable population. Unlike Diamond City, it is not built around battle or loot, but feels like a brief inhabited refuge in the mineral wilderness.
 
 <img width="720" alt="town_of_fortune" src="image/world/town_of_fortune.png" />
 
@@ -70,13 +70,13 @@ Ore Continent now consists of two large biomes. Its three dense resource layers 
 
 ### 鉱石の大地
 
-`鉱石の大地` は、鉱石大陸の広く平坦な主バイオームです。巨大な鉱物層を直接掘り進める体験を保ち、通常鉱石と深層鉱石を素早く集めるのに適しています。
+`鉱石の大地` は、鉱石大陸でもっとも開けた、鉱物の平原という印象に近い主バイオームです。平坦な地表からは遠くまで続く鉱物層を見渡せ、この次元の主題である「掘れば資源に届く」という感覚をもっとも素直に味わえます。鉱石の森よりも静かで大規模採掘に向いており、最初の採掘拠点を置く場所としても適しています。
 
 <img width="720" alt="ore_land" src="image/world/ore_land.png" />
 
 ### 鉱石の森
 
-`鉱石の森` は鉱物の木が特徴です。石炭、鉄、銅、金、ラピス、レッドストーン、エメラルド、ダイヤモンド、ネザークォーツが、それぞれ対応する鉱物でできた幹と樹冠の木を作ります。`幸運の町` はここにのみ生成されます。
+`鉱石の森` では、本来地下に眠るはずの富が地表へ現れます。石炭、鉄、銅、金、ラピス、レッドストーン、エメラルド、ダイヤモンド、ネザークォーツは、それぞれ対応する鉱物の幹と樹冠を持つ木となり、資源そのものが森をつくっているような景観を生み出します。鉱石の大地よりも密度と探索感があり、`幸運の町` が生成される唯一の場所です。
 
 <img width="720" alt="ore_forest" src="image/world/ore_forest.png" />
 
@@ -84,13 +84,13 @@ Ore Continent now consists of two large biomes. Its three dense resource layers 
 
 ### ダイヤモンドシティ
 
-`ダイヤモンドシティ` は鉱石大陸の中核的な戦利品構造物です。`黒曜石ゴーレム` の守衛が城内と周辺へ継続的に補充され、`鉱石コア` と `蒼穹の遠藍` を入手できます。
+`ダイヤモンドシティ` は鉱石大陸におけるもっとも中核的な専用構造物であり、この次元へ入った後に目指すべき明確な探索目標です。防衛は `黒曜石ゴーレム` に支えられ、最初から配置された守衛に加え、プレイヤーが近づくと城内と周辺へ新たな守衛が補充され続けます。ここでは `鉱石コア` と `蒼穹の遠藍` を得られ、前者は Supreme の後続クラフトに、後者は Universe ルートを開く六色の鍵の一つになります。
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 
 ### 幸運の町
 
-`幸運の町` は `鉱石の森` に生成される大きな集落です。道路、家、農地、村人の区画はジグソー構造で組み立てられ、プレイヤーが近くにいる間は、最大 `16` 人の村人と `16` 匹の羊・豚・鶏・牛がゆっくり補充されます。
+`幸運の町` は `鉱石の森` の奥に隠れる大きな集落です。道路、家、農地、村人の区画が自然に繋がり、鉱物の木に囲まれた景観の中で、ここだけが不思議なほど生活の気配を持っています。プレイヤーが近くにいる間は村人と家畜がゆっくり補充され、町は安定した住民と牧畜の規模を取り戻していきます。戦いと戦利品が中心のダイヤモンドシティとは異なり、鉱物の荒野で一息つける生活の拠点のような場所です。
 
 <img width="720" alt="town_of_fortune" src="image/world/town_of_fortune.png" />
 
@@ -102,13 +102,13 @@ El Continente de Mineral ahora tiene dos biomas grandes. En ambos se conservan t
 
 ### Tierra Mineral
 
-`Tierra Mineral` es el bioma principal, amplio y llano. Conserva la experiencia de minar directamente enormes capas de minerales y es ideal para obtener minerales normales y profundos con rapidez.
+`Tierra Mineral` es el bioma principal más amplio y el que más recuerda a una llanura de minerales. Su superficie plana deja ver las capas que se extienden a lo lejos y expresa de forma directa la idea central de la dimensión: aquí la riqueza no se esconde, pues basta cavar para encontrar recurso tras recurso. Más tranquilo y apto para minería a gran escala que Bosque Mineral, es el mejor lugar para establecer un primer puesto de extracción.
 
 <img width="720" alt="ore_land" src="image/world/ore_land.png" />
 
 ### Bosque Mineral
 
-`Bosque Mineral` se caracteriza por árboles minerales. Carbón, hierro, cobre, oro, lapislázuli, redstone, esmeralda, diamante y cuarzo del Nether forman árboles con troncos y copas de sus bloques correspondientes. `Pueblo de la Fortuna` solo aparece aquí.
+`Bosque Mineral` lleva a la superficie la riqueza que normalmente duerme bajo tierra. Carbón, hierro, cobre, oro, lapislázuli, redstone, esmeralda, diamante y cuarzo del Nether forman árboles con troncos y copas de sus bloques correspondientes, como si los propios recursos hubieran sustituido al bosque. Es más denso y exploratorio que Tierra Mineral, y es el único lugar donde aparece `Pueblo de la Fortuna`.
 
 <img width="720" alt="ore_forest" src="image/world/ore_forest.png" />
 
@@ -116,12 +116,12 @@ El Continente de Mineral ahora tiene dos biomas grandes. En ambos se conservan t
 
 ### Ciudad Diamante
 
-`Ciudad Diamante` es la estructura principal de botín del Continente de Mineral. Los defensores `Gólem de Obsidiana` se reponen continuamente dentro y alrededor de la ciudad; allí se consiguen `Núcleo de Mineral` y `Azul Celeste Lejano`.
+`Ciudad Diamante` es la estructura exclusiva más central del Continente de Mineral y el objetivo de exploración más claro tras entrar en la dimensión. Su defensa depende de los `Gólems de Obsidiana`: ya hay guardias al generarse la estructura y se reponen más dentro y alrededor de la ciudad cuando los jugadores se acercan, manteniendo una presión cuerpo a cuerpo pesada y constante. Aquí se consiguen `Núcleo de Mineral` y `Azul Celeste Lejano`, uno para las recetas posteriores de Suprema y el otro como una de las seis llaves de color de la ruta Universal.
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 
 ### Pueblo de la Fortuna
 
-`Pueblo de la Fortuna` es un gran asentamiento que aparece en `Bosque Mineral`. Sus caminos, casas, campos y áreas de aldeanos se montan mediante estructuras jigsaw y, mientras haya jugadores cerca, su población se repone lentamente hasta `16` aldeanos y `16` animales entre ovejas, cerdos, gallinas y vacas.
+`Pueblo de la Fortuna` es un gran asentamiento escondido en lo profundo de `Bosque Mineral`. Sus caminos, casas, campos y áreas de aldeanos se unen de manera natural y, rodeado de árboles minerales, conserva una inusual sensación de vida cotidiana. Mientras los jugadores permanezcan cerca, los aldeanos y animales se reponen poco a poco hasta recuperar una población estable. A diferencia de Ciudad Diamante, no gira en torno al combate ni al botín, sino que parece un lugar donde detenerse dentro de la naturaleza mineral.
 
 <img width="720" alt="town_of_fortune" src="image/world/town_of_fortune.png" />
