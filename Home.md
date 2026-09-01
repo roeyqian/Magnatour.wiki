@@ -31,7 +31,8 @@
 | 维度 | 群系 | 结构 |
 |---|---|---|
 | [丰收大陆](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | 小麦平原、西瓜丛林、南瓜峡谷、大湖、湖心岛 | 黄金钟楼 |
-| [矿石大陆](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 矿石大陆 | 钻石城 |
+| [矿石大陆](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 矿石陆地、矿石森林 | 钻石城、幸运镇 |
+| [寰宇元界](https://github.com/roeyqian/Magnatour/wiki/World-‐-Universe-Meta) | 寰宇元界虚空 | 寰宇传送门中枢 |
 
 <img width="32" align="left" alt="mob" src="image/mob.png" />
 
@@ -83,7 +84,8 @@ The mod registers four separate creative tabs:
 | Dimension | Biome | Structure |
 |---|---|---|
 | [Harvest Continent](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | Wheat Plains, Watermelon Jungle, Pumpkin Canyon, Great Lake, Lake Isle | Golden Clock Tower |
-| [Ore Continent](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Ore Continent | Diamond City |
+| [Ore Continent](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Ore Land, Ore Forest | Diamond City, Town of Fortune |
+| [Universe Meta](https://github.com/roeyqian/Magnatour/wiki/World-‐-Universe-Meta) | Universe Meta Void | Universe portal hub |
 
 <img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 
@@ -135,7 +137,8 @@ Current mob overview:
 | ディメンション | バイオーム | 構造物 |
 |---|---|---|
 | [収穫大陸](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | 小麦平原、スイカジャングル、カボチャ峡谷、大湖、湖心島 | 黄金の鐘楼 |
-| [鉱石大陸](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 鉱石大陸 | ダイヤモンドシティ |
+| [鉱石大陸](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | 鉱石の大地、鉱石の森 | ダイヤモンドシティ、幸運の町 |
+| [寰宇元界](https://github.com/roeyqian/Magnatour/wiki/World-‐-Universe-Meta) | 寰宇元界の虚空 | 寰宇ポータルの中継地 |
 
 <img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 
@@ -187,7 +190,8 @@ El mod registra cuatro pestañas creativas independientes:
 | Dimensión | Bioma | Estructura |
 |---|---|---|
 | [Continente de la Cosecha](https://github.com/roeyqian/Magnatour/wiki/World-‐-Harvest-Continent) | Llanuras de Trigo, Jungla de Sandías, Cañón de Calabazas, Gran Lago, Isla del Lago | Torre del Reloj Dorada |
-| [Continente de Mineral](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Continente de Mineral | Ciudad Diamante |
+| [Continente de Mineral](https://github.com/roeyqian/Magnatour/wiki/World-‐-Ore-Continent) | Tierra Mineral, Bosque Mineral | Ciudad Diamante, Pueblo de la Fortuna |
+| [Meta Universal](https://github.com/roeyqian/Magnatour/wiki/World-‐-Universe-Meta) | Vacío de la Meta Universal | Centro de portales Universal |
 
 <img width="32" height="32" align="left" alt="mob" src="image/mob.png" />
 

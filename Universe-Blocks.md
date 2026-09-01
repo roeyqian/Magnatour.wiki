@@ -55,6 +55,7 @@
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | Universe Sapling | Crafted from `Universe Star + Universe Wand + Universe Block`, and can be planted to grow a `Universe Tree` |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | Primordial Ultimate Block | Crafted from `Rebirth Dawnlight` and `Death Oblivion Shade`. It can be further crafted into `Universe Star`, or broken down into `9` `Primordial Ultimate Fragments` |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | Universe Block | Compressed from `Universe Star`, and can also be broken back down into `9` stars. Right-click by default to toggle its virtual lighting state; when lit, it projects maximum-level light into nearby air blocks. It is also the recipe base for many advanced Universe items |
+| — | Universe Meta Portal | An unobtainable portal block. Arrange `Universe Blocks` as a horizontal `5×5` frame (leave the four corners empty; use `12` edge blocks) and right-click each frame block to light it; the centre `3×3` then fills with the portal. It travels between the Overworld and Universe Meta |
 
 ### Functional Blocks
 
@@ -91,6 +92,7 @@
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | Universe の苗木 | `Universe の星 + Universe の杖 + Universe ブロック` でクラフトされ、植えることで `Universe の木` を育てられます |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | 原初究極ブロック | `再生の暁光` と `死滅の幽影` からクラフトされ、さらに `Universe の星` に加工できるほか、`9` 個の `原初究極の欠片` に分解することもできます |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | Universe ブロック | `Universe の星` を圧縮して作られ、`9` 個の星へ戻すこともできます。デフォルトで右クリックすると仮想照明の状態を切り替えられ、点灯時には周囲の空気ブロックへ最高レベルの明るさを投射します。また、多くの Universe 上位アイテムの配方土台でもあります |
+| — | 寰宇元界ポータル | 入手不可のポータルブロックです。`Universe ブロック` を水平の `5×5` 枠（四隅は空け、辺の `12` ブロックを使用）に配置し、各枠を右クリックで点灯すると、中央の `3×3` がポータルで満たされます。オーバーワールドと寰宇元界を往復できます |
 
 ### 機能ブロック
 
@@ -127,6 +129,7 @@
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | Brote Universal | Se fabrica con `Estrella Universal + Vara Universal + Bloque Universal` y puede plantarse para hacer crecer un `Árbol Universal` |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | Bloque Primordial Definitivo | Se fabrica con `Luz del Alba del Renacimiento` y `Sombra de la Extinción de la Muerte`. Puede seguir usándose para fabricar `Estrella Universal`, o descomponerse en `9` `Fragmentos Primordiales Definitivos` |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | Bloque Universal | Se comprime a partir de `Estrella Universal` y también puede deshacerse de nuevo en `9` estrellas. Con clic derecho cambia por defecto su estado de iluminación virtual; cuando está encendido, proyecta el nivel máximo de luz sobre los bloques de aire cercanos. También sirve como base de receta para muchos objetos universales avanzados |
+| — | Portal de la Meta Universal | Bloque de portal no obtenible. Coloca `Bloques Universales` en un marco horizontal de `5×5` (deja vacías las cuatro esquinas y usa `12` bloques de borde) y enciende cada bloque del marco con clic derecho; el centro `3×3` se llena con el portal. Permite viajar entre el Mundo Superior y la Meta Universal |
 
 ### Bloques funcionales
 

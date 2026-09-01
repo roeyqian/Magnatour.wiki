@@ -16,8 +16,8 @@
 | <img width="32" height="32"  alt="universe_dark"  src="image/item/universe_dark.png" /> | 死亡寂灭鬼影 | 由 `大地翠灵 + 苍穹远蓝 + 深渊暗影` 在寰宇工作站合成，是`原始究极方块`的核心材料之一 |
 | <img width="32" height="32"  alt="universe_primary_fragment"  src="image/item/universe_primary_fragment.png" /> | 原始究极碎片 | 由`原始究极方块`拆解得来，也可在`寰宇烧炼厂`烧炼 `基岩` 获取 |
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | 寰宇之星 | 大多数寰宇成品都离不开的终局材料，具有极高燃料效率，使用时可无条件恢复若干点血量 |
-| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | 寰宇盛宴 | 终极食物与催熟道具，食用能提供夸张的饱食度并给予玩家顶级生命恢复效果，同时也能当作骨粉使用，绝大多数情况下都不会被消耗 |
-| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | 寰宇守卫刷怪蛋 | 由 `寰宇之星` 合成，能够召唤最强的生物`寰宇守卫` |
+| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | 寰宇盛宴 | 终极食物，提供极高的饱食度与饱和度 |
+| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | 寰宇守卫刷怪蛋 | 由 `寰宇之星` 合成，按原版刷怪蛋方式召唤最强的生物`寰宇守卫` |
 
 ### 武器与装备
 
@@ -51,8 +51,8 @@
 | <img width="32" height="32"  alt="universe_dark"  src="image/item/universe_dark.png" /> | Death Oblivion Shade | Crafted in the Universe Workstation from `Earth Emerald Spirit + Skyfar Azure + Abyss Shadow`, and is one of the core materials for `Primordial Ultimate Block` |
 | <img width="32" height="32"  alt="universe_primary_fragment"  src="image/item/universe_primary_fragment.png" /> | Primordial Ultimate Fragment | Obtained by dismantling `Primordial Ultimate Block`, and can also be acquired by smelting `Bedrock` in the `Universe Refinery` |
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | Universe Star | The endgame material behind most Universe items. It has extremely high fuel efficiency, and restores several points of health unconditionally when used |
-| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Universe Banquet | The ultimate food and crop-growth tool. Eating it grants outrageous hunger restoration and top-tier regeneration, and it can also be used as bone meal. In most cases, it will not be consumed |
-| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Universe Guardian Spawn Egg | Crafted from `Universe Star`, and summons the strongest creature, `Universe Guardian` |
+| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Universe Banquet | The ultimate food, providing exceptionally high hunger restoration and saturation |
+| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Universe Guardian Spawn Egg | Crafted from `Universe Star`; it summons the strongest creature, `Universe Guardian`, using normal spawn-egg behaviour |
 
 ### Weapons and Equipment
 
@@ -86,8 +86,8 @@
 | <img width="32" height="32"  alt="universe_dark"  src="image/item/universe_dark.png" /> | 死滅の幽影 | `大地の翠霊 + 蒼穹の遠藍 + 深淵の暗影` を Universe 作業ステーションでクラフトして得られ、`原初究極ブロック` の中核素材の一つです |
 | <img width="32" height="32"  alt="universe_primary_fragment"  src="image/item/universe_primary_fragment.png" /> | 原初究極の欠片 | `原初究極ブロック` を分解して得られるほか、`Universe 精錬工場` で `岩盤` を精錬して入手することもできます |
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | Universe の星 | ほとんどの Universe 完成品に必要となる終局素材です。非常に高い燃料効率を持ち、使用時には無条件で数ポイントの体力を回復します |
-| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Universe 宴 | 究極の食料兼成長促進アイテムです。食べると破格の満腹度を与え、最上級の自然回復効果を付与します。また骨粉のようにも使え、多くの場合は消費されません |
-| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Universe 守衛スポーンエッグ | `Universe の星` でクラフトされ、最強の生物 `Universe Guardian` を召喚できます |
+| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Universe 宴 | 非常に高い満腹度と隠し満腹度を回復する究極の食料です |
+| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Universe 守衛スポーンエッグ | `Universe の星` でクラフトされ、通常のスポーンエッグと同様の挙動で最強の生物 `Universe Guardian` を召喚します |
 
 ### 武器と装備
 
@@ -121,8 +121,8 @@
 | <img width="32" height="32"  alt="universe_dark"  src="image/item/universe_dark.png" /> | Sombra de la Extinción de la Muerte | Se fabrica en la Estación de Trabajo Universal con `Espíritu Esmeralda de la Tierra + Azul Celeste Lejano + Sombra Abisal`, y es uno de los materiales centrales del `Bloque Primordial Definitivo` |
 | <img width="32" height="32"  alt="universe_primary_fragment"  src="image/item/universe_primary_fragment.png" /> | Fragmento Primordial Definitivo | Se obtiene al desmontar `Bloque Primordial Definitivo`, y también puede conseguirse fundiendo `Bedrock` en la `Refinería Universal` |
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | Estrella Universal | El material final del que dependen la mayoría de los objetos universales. Tiene una eficiencia de combustible extremadamente alta y, al usarse, restaura sin condiciones varios puntos de salud |
-| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Banquete Universal | El alimento definitivo y herramienta de crecimiento acelerado. Al consumirse, otorga una cantidad absurda de saciedad y un efecto de regeneración de primer nivel; también puede usarse como polvo de hueso y, en la mayoría de los casos, no se consume |
-| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Huevo Generador del Guardián Universal | Se fabrica con `Estrella Universal` y permite invocar a la criatura más poderosa, `Guardián Universal` |
+| <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Banquete Universal | El alimento definitivo, que aporta una cantidad excepcionalmente alta de hambre y saturación |
+| <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Huevo Generador del Guardián Universal | Se fabrica con `Estrella Universal` e invoca a la criatura más poderosa, el `Guardián Universal`, con el comportamiento normal de un huevo generador |
 
 ### Armas y equipo
 
