@@ -23,7 +23,7 @@
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-由哭泣和黑曜石与超凡南瓜头召唤而来。黑曜石傀儡属于偏厚重的前排召唤单位，它拥有比铁傀儡强得多的正面承伤能力和持续近战能力，适合在中近距离顶住敌对生物的推进。如果是野生的黑曜石傀儡则会主动进攻包括玩家在内的一切生物实体。死亡后有概率掉落一定数量的黑曜石或哭泣的黑曜石。
+由 4 个哭泣的黑曜石摆成 T 形，并在顶部放置 1 个超凡南瓜头召唤而来。黑曜石傀儡属于偏厚重的前排召唤单位，它拥有比铁傀儡强得多的正面承伤能力和持续近战能力，适合在中近距离顶住敌对生物的推进。如果是野生的黑曜石傀儡则会主动进攻包括玩家在内的一切生物实体。死亡后有概率掉落一定数量的黑曜石或哭泣的黑曜石。
     </td>
   </tr>
 </table>
@@ -66,7 +66,7 @@ An abnormal existence that is difficult to classify, with no awareness and no mo
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-Summoned using Crying Obsidian, Obsidian, and the Supreme Pumpkin Head. Obsidian Golem is a heavy front-line summon unit with much stronger frontal tanking and sustained melee ability than an Iron Golem, making it suitable for holding back hostile mobs at mid to close range. Wild Obsidian Golems, on the other hand, will actively attack all living entities including players. Upon death, it has a chance to drop a certain amount of Obsidian or Crying Obsidian.
+Summoned by arranging 4 Crying Obsidian blocks in a T shape and placing 1 Supreme Pumpkin Head on top. Obsidian Golem is a heavy front-line summon unit with much stronger frontal tanking and sustained melee ability than an Iron Golem, making it suitable for holding back hostile mobs at mid to close range. Wild Obsidian Golems, on the other hand, will actively attack all living entities including players. Upon death, it has a chance to drop a certain amount of Obsidian or Crying Obsidian.
     </td>
   </tr>
 </table>
@@ -109,7 +109,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-泣く黒曜石、黒曜石、そして Supreme カボチャ頭によって召喚されます。黒曜石ゴーレムは重厚寄りの前衛召喚ユニットで、アイアンゴーレムよりはるかに強い正面受け性能と継続近接能力を持ち、中近距離で敵性モブの前進を食い止めるのに適しています。なお、野生の黒曜石ゴーレムはプレイヤーを含むすべての生物エンティティに対して能動的に攻撃します。倒すと一定数の黒曜石または泣く黒曜石を落とすことがあります。
+泣く黒曜石 4 個を T 字型に組み、その上に Supreme カボチャ頭を 1 個置いて召喚します。黒曜石ゴーレムは重厚寄りの前衛召喚ユニットで、アイアンゴーレムよりはるかに強い正面受け性能と継続近接能力を持ち、中近距離で敵性モブの前進を食い止めるのに適しています。なお、野生の黒曜石ゴーレムはプレイヤーを含むすべての生物エンティティに対して能動的に攻撃します。倒すと一定数の黒曜石または泣く黒曜石を落とすことがあります。
     </td>
   </tr>
 </table>
@@ -152,7 +152,7 @@ Una existencia anómala difícil de clasificar, sin conciencia y sin movimiento 
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-Se invoca con Obsidiana Llorosa, Obsidiana y la Cabeza de Calabaza Suprema. El Gólem de Obsidiana es una unidad invocada de primera línea orientada a la resistencia, con una capacidad frontal de absorción de daño y una presencia cuerpo a cuerpo sostenida muy superiores a las de un Gólem de Hierro, por lo que resulta adecuado para frenar el avance de criaturas hostiles a media y corta distancia. Los Gólems de Obsidiana salvajes, por otro lado, atacarán activamente a todas las entidades vivas, incluidos los jugadores. Al morir, puede soltar cierta cantidad de Obsidiana o de Obsidiana Llorosa.
+Se invoca colocando 4 bloques de Obsidiana Llorosa en forma de T y 1 Cabeza de Calabaza Suprema encima. El Gólem de Obsidiana es una unidad invocada de primera línea orientada a la resistencia, con una capacidad frontal de absorción de daño y una presencia cuerpo a cuerpo sostenida muy superiores a las de un Gólem de Hierro, por lo que resulta adecuado para frenar el avance de criaturas hostiles a media y corta distancia. Los Gólems de Obsidiana salvajes, por otro lado, atacarán activamente a todas las entidades vivas, incluidos los jugadores. Al morir, puede soltar cierta cantidad de Obsidiana o de Obsidiana Llorosa.
     </td>
   </tr>
 </table>

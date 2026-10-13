@@ -22,7 +22,7 @@
 
 ### 大湖
 
-`大湖` 是丰收大陆中最开阔也最空旷的水域群系，深水一直延伸至虚空。重做后的地形会以更自然的过渡把湖岸融入周边陆地，并保留散布其间的 `湖心岛`；这些岛屿让大湖不再是生硬切开的水域，而是一片适合远眺与探索的辽阔湖区。
+`大湖` 是丰收大陆中最开阔也最空旷的水域群系，水面位于 Y=64，下方有起伏的湖床，其高度限制在 Y=26～52。重做后的地形会以更自然的过渡把湖岸融入周边陆地，并保留散布其间的 `湖心岛`；这些岛屿让大湖不再是生硬切开的水域，而是一片适合远眺与探索的辽阔湖区。
 
 <img width="720"  alt="big_lake"  src="image/world/big_lake.png" />
 
@@ -68,7 +68,7 @@
 
 ### Great Lake
 
-`Great Lake` is the broadest and emptiest water biome in Harvest Continent, with deep water extending all the way to the void. The reworked terrain now blends its shores naturally into the surrounding land while retaining scattered `Lake Isle`s, making the lake a broad exploration area rather than a sharply cut body of water.
+`Great Lake` is the broadest and emptiest water biome in Harvest Continent, with its water surface at Y=64 and a varying lake bed constrained to Y=26–52. The reworked terrain now blends its shores naturally into the surrounding land while retaining scattered `Lake Isle`s, making the lake a broad exploration area rather than a sharply cut body of water.
 
 <img width="720"  alt="big_lake"  src="image/world/big_lake.png" />
 
@@ -114,7 +114,7 @@ Inside `Golden Clock Tower` exists a stable and clearly defined hostile defense 
 
 ### 大湖
 
-`大湖` は収穫大陸でもっとも広大で空白感の強い水域バイオームであり、深い水はそのまま虚空まで続きます。地形の刷新後は湖岸が周辺の陸地へより自然に溶け込み、点在する `湖心島` はそのまま残ります。大湖は不自然に切り取られた水域ではなく、見渡しと探索のための広大な湖区になりました。
+`大湖` は収穫大陸でもっとも広大で空白感の強い水域バイオームであり、水面は Y=64 にあり、その下には Y=26～52 の範囲に制限された起伏のある湖底があります。地形の刷新後は湖岸が周辺の陸地へより自然に溶け込み、点在する `湖心島` はそのまま残ります。大湖は不自然に切り取られた水域ではなく、見渡しと探索のための広大な湖区になりました。
 
 <img width="720"  alt="big_lake"  src="image/world/big_lake.png" />
 
@@ -160,7 +160,7 @@ Inside `Golden Clock Tower` exists a stable and clearly defined hostile defense 
 
 ### Gran Lago
 
-`Gran Lago` es el bioma acuático más amplio y más vacío de todo Continente de la Cosecha, con aguas profundas que llegan hasta el vacío. El terreno renovado integra ahora sus orillas de forma más natural con las tierras vecinas y conserva las `Islas del Lago` dispersas; el lago pasa a ser una amplia zona de exploración en lugar de una masa de agua cortada con brusquedad.
+`Gran Lago` es el bioma acuático más amplio y más vacío de todo Continente de la Cosecha, con la superficie del agua en Y=64 y un fondo irregular cuya altura está limitada a Y=26–52. El terreno renovado integra ahora sus orillas de forma más natural con las tierras vecinas y conserva las `Islas del Lago` dispersas; el lago pasa a ser una amplia zona de exploración en lugar de una masa de agua cortada con brusquedad.
 
 <img width="720"  alt="big_lake"  src="image/world/big_lake.png" />
 

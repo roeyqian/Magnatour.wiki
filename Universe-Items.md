@@ -23,7 +23,7 @@
 
 | Icon | 物品名 | 描述 |
 |---|---|---|
-| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | 寰宇杖 | 由 `寰宇之星 + 烈焰棒 + 旋风棒` 合成，攻击伤害与抢夺等级将由经验值决定 |
+| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | 寰宇杖 | 由 寰宇之星 + 烈焰棒 + 旋风棒 合成。命中时按玩家经验等级额外造成伤害，并按该等级的次数生成目标战利品表的掉落 |
 | <img width="32" height="32"  alt="universe_ultima_sword"  src="image/item/universe_ultima_sword.png" /> | 寰宇终剑 | 由`寰宇之星 + 寰宇杖`合成，默认按 `U` 可切换模式：模式 `0` 负责点火与高额灼烧斩击，模式 `1` 发射寰宇火球与强制处决目标 |
 | <img width="32" height="32"  alt="universe_omni_blade"  src="image/item/universe_omni_blade.png" /> | 寰宇全能刃 | 由`寰宇之星 + 寰宇杖`合成，默认按 `U` 可切换模式：模式 `0` 集锄具与锹具于一体，模式 `1` 拥有精准采集 Plus 以及连锁挖掘的能力 |
 | <img width="32" height="32"  alt="universe_console"  src="image/item/universe_console.png" /> | 寰宇控制台 | 由`寰宇杖 + 命令方块`合成，默认按 `U` 可切换模式：能够绑定并无视距离 / 维度的远程访问各种功能方块 |
@@ -32,6 +32,8 @@
 | <img width="32" height="32"  alt="universe_chestplate"  src="image/item/universe_chestplate.png" /> | 寰宇胸甲 | 由`寰宇之星`合成，一定的免伤概率，持续清除着火、冻结与中毒状态，完全免疫火焰和冻结伤害，并直接赋予玩家飞行能力 |
 | <img width="32" height="32"  alt="universe_leggings"  src="image/item/universe_leggings.png" /> | 寰宇护腿 | 由`寰宇之星`合成，一定的免伤概率，冲刺时额外提速，提高跨步高度与跳跃强度，涉水、入岩浆和与胸甲联动飞行时都会继续强化机动性 |
 | <img width="32" height="32"  alt="universe_boots"  src="image/item/universe_boots.png" /> | 寰宇靴子 | 由`寰宇之星`合成，一定的免伤概率，可在水面与岩浆表面行走，潜行时双击前进键可触发一小段距离的瞬移冲刺 |
+
+寰宇防具的免伤概率按实际穿戴件数叠加：每件增加约 33.3%，两件约 66.6%，三件约 99.9%，四件在该伤害判定中达到 100%。此效果阻止常规伤害处理，不等同于阻止直接移除实体。
 
 # Magnatour
 
@@ -58,7 +60,7 @@
 
 | Icon | Item | Description |
 |---|---|---|
-| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Universe Wand | Crafted from `Universe Star + Blaze Rod + Breeze Rod`. Its attack damage and Looting level are determined by experience level |
+| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Universe Wand | Crafted from Universe Star + Blaze Rod + Breeze Rod. On hit, it applies additional damage equal to the player's experience level and generates drops from the target's loot table that many times |
 | <img width="32" height="32"  alt="universe_ultima_sword"  src="image/item/universe_ultima_sword.png" /> | Universe Ultima Sword | Crafted from `Universe Star + Universe Wand`. Press `U` by default to switch modes: mode `0` handles ignition and high-burn slashes, while mode `1` fires Universe fireballs and forcibly executes targets |
 | <img width="32" height="32"  alt="universe_omni_blade"  src="image/item/universe_omni_blade.png" /> | Universe Omni Blade | Crafted from `Universe Star + Universe Wand`. Press `U` by default to switch modes: mode `0` combines hoe and shovel functions, while mode `1` grants Silk Touch Plus and chained mining capabilities |
 | <img width="32" height="32"  alt="universe_console"  src="image/item/universe_console.png" /> | Universe Console | Crafted from `Universe Wand + Command Block`. Press `U` by default to switch modes: it can bind to and remotely access various utility blocks while ignoring distance and dimension limits |
@@ -67,6 +69,8 @@
 | <img width="32" height="32"  alt="universe_chestplate"  src="image/item/universe_chestplate.png" /> | Universe Chestplate | Crafted from `Universe Star`. It has a chance to negate damage, continuously removes burning, freezing, and poison, grants full immunity to fire and freezing damage, and directly gives the player flight |
 | <img width="32" height="32"  alt="universe_leggings"  src="image/item/universe_leggings.png" /> | Universe Leggings | Crafted from `Universe Star`. It has a chance to negate damage, grants extra speed while sprinting, increases step height and jump strength, and further enhances mobility while wading, moving through lava, or flying together with the chestplate |
 | <img width="32" height="32"  alt="universe_boots"  src="image/item/universe_boots.png" /> | Universe Boots | Crafted from `Universe Star`. It has a chance to negate damage, allows walking on water and lava surfaces, and while sneaking, double-tapping the forward key triggers a short-range teleport dash |
+
+Universe armor damage negation stacks by the number of pieces worn: approximately 33.3% for one piece, 66.6% for two, 99.9% for three, and 100% for four in this damage check. This prevents ordinary damage processing, rather than direct entity removal.
 
 # 偉大な旅
 
@@ -93,7 +97,7 @@
 
 | Icon | アイテム名 | 説明 |
 |---|---|---|
-| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Universe 杖 | `Universe の星 + ブレイズロッド + ブリーズロッド` でクラフトされ、攻撃力と Looting レベルは経験値によって決まります |
+| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Universe 杖 | Universe の星 + ブレイズロッド + ブリーズロッドでクラフトします。命中時にプレイヤーの経験値レベルと同じ数値の追加ダメージを与え、そのレベルと同じ回数だけ対象のルートテーブルからドロップを生成します |
 | <img width="32" height="32"  alt="universe_ultima_sword"  src="image/item/universe_ultima_sword.png" /> | Universe 終剣 | `Universe の星 + Universe 杖` でクラフトされ、デフォルトで `U` キーでモードを切り替えられます。モード `0` は着火と高火傷斬撃、モード `1` は Universe 火球の発射と対象の強制処刑を担当します |
 | <img width="32" height="32"  alt="universe_omni_blade"  src="image/item/universe_omni_blade.png" /> | Universe 万能刃 | `Universe の星 + Universe 杖` でクラフトされ、デフォルトで `U` キーでモードを切り替えられます。モード `0` はクワとシャベルを兼ね、モード `1` はシルクタッチ Plus と連鎖採掘能力を持ちます |
 | <img width="32" height="32"  alt="universe_console"  src="image/item/universe_console.png" /> | Universe コンソール | `Universe 杖 + コマンドブロック` でクラフトされ、デフォルトで `U` キーでモードを切り替えられます。距離や次元を無視して各種機能ブロックをバインドし、遠隔アクセスできます |
@@ -102,6 +106,8 @@
 | <img width="32" height="32"  alt="universe_chestplate"  src="image/item/universe_chestplate.png" /> | Universe チェストプレート | `Universe の星` でクラフトされます。一定確率でダメージを無効化し、炎上・凍結・毒状態を継続的に解除し、火炎ダメージと凍結ダメージを完全に無効化し、さらにプレイヤーへ直接飛行能力を与えます |
 | <img width="32" height="32"  alt="universe_leggings"  src="image/item/universe_leggings.png" /> | Universe レギンス | `Universe の星` でクラフトされます。一定確率でダメージを無効化し、ダッシュ時に追加加速を与え、段差越え能力と跳躍力を高め、水上移動・溶岩進入・胸甲との連動飛行時には機動力がさらに強化されます |
 | <img width="32" height="32"  alt="universe_boots"  src="image/item/universe_boots.png" /> | Universe ブーツ | `Universe の星` でクラフトされます。一定確率でダメージを無効化し、水面や溶岩面を歩行でき、スニーク中に前進キーを二度押しすると短距離の瞬間移動ダッシュを発動できます |
+
+Universe 防具のダメージ無効化率は装着数で増加し、1 部位で約 33.3%、2 部位で約 66.6%、3 部位で約 99.9%、4 部位でこのダメージ判定を 100% 無効化します。通常のダメージ処理を防ぐ効果であり、エンティティの直接削除を防ぐものではありません。
 
 # Magnoruta
 
@@ -128,7 +134,7 @@
 
 | Icon | Objeto | Descripción |
 |---|---|---|
-| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Vara Universal | Se fabrica con `Estrella Universal + Vara de Blaze + Vara de Breeze`, y su daño de ataque y nivel de Saqueo dependen de la experiencia |
+| <img width="32" height="32"  alt="universe_stick"  src="image/item/universe_stick.png" /> | Vara Universal | Se fabrica con Estrella Universal + Vara de Blaze + Vara de Breeze. Al golpear, aplica daño adicional igual al nivel de experiencia del jugador y genera botín de la tabla del objetivo ese mismo número de veces |
 | <img width="32" height="32"  alt="universe_ultima_sword"  src="image/item/universe_ultima_sword.png" /> | Espada Última Universal | Se fabrica con `Estrella Universal + Vara Universal`. Por defecto, `U` cambia de modo: el modo `0` se encarga de prender fuego y realizar tajos con gran quemadura, mientras que el modo `1` dispara bolas de fuego universales y ejecuta por la fuerza al objetivo |
 | <img width="32" height="32"  alt="universe_omni_blade"  src="image/item/universe_omni_blade.png" /> | Hoja Omnipotente Universal | Se fabrica con `Estrella Universal + Vara Universal`. Por defecto, `U` cambia de modo: el modo `0` combina azada y pala, mientras que el modo `1` ofrece Toque de Seda Plus y capacidad de minería en cadena |
 | <img width="32" height="32"  alt="universe_console"  src="image/item/universe_console.png" /> | Consola Universal | Se fabrica con `Vara Universal + Bloque de Comandos`. Por defecto, `U` cambia de modo: puede vincularse y acceder a distancia a distintos bloques funcionales ignorando distancia y dimensión |
@@ -137,3 +143,5 @@
 | <img width="32" height="32"  alt="universe_chestplate"  src="image/item/universe_chestplate.png" /> | Peto Universal | Se fabrica con `Estrella Universal`. Tiene cierta probabilidad de anular daño, elimina de forma continua los estados de quemadura, congelación y veneno, otorga inmunidad total al fuego y al daño por congelación, y concede directamente la capacidad de volar |
 | <img width="32" height="32"  alt="universe_leggings"  src="image/item/universe_leggings.png" /> | Grebas Universales | Se fabrica con `Estrella Universal`. Tiene cierta probabilidad de anular daño, aumenta aún más la velocidad al esprintar, mejora la altura de paso y la fuerza de salto, y sigue reforzando la movilidad al cruzar agua, entrar en lava o volar en combinación con el peto |
 | <img width="32" height="32"  alt="universe_boots"  src="image/item/universe_boots.png" /> | Botas Universales | Se fabrica con `Estrella Universal`. Tiene cierta probabilidad de anular daño, permite caminar sobre la superficie del agua y de la lava, y al estar agachado, pulsar dos veces la tecla de avance activa una corta embestida de teletransporte |
+
+La anulación de daño de la armadura Universal depende de las piezas equipadas: aproximadamente 33,3% con una, 66,6% con dos, 99,9% con tres y 100% con cuatro en esta comprobación de daño. Impide el procesamiento habitual de daño, pero no la eliminación directa de la entidad.

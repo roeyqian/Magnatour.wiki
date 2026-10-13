@@ -31,9 +31,11 @@
 | <img width="32" height="32"  alt="supreme_furnace"  src="image/item/supreme_furnace.png" /> | 超凡熔炉 | 支持原版烧炼与 `超凡` 烧炼配方，能够显著放大燃料效率与燃烧速度 |
 | <img width="32" height="32"  alt="supreme_reserver"  src="image/item/supreme_reserver.png" /> | 超凡逆向仪 | 把成品放进左槽后，会尝试反查其对应的合成配方，并把可选材料布局展示出来，确认后可把成品拆回原配方原料 |
 | <img width="32" height="32"  alt="supreme_chest"  src="image/item/supreme_chest.png" /> | 超凡箱子 | 相比原版箱子容量更大，并且支持三联组成超大箱子 |
-| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | 红石触发器 | 可配置 `持续 / 脉冲` 两种输出模式，并允许自定义 `1` 到 `72000` tick 的频率，是做定时红石的简化神器 |
+| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | 红石触发器 | 可配置 持续 / 脉冲 两种输出模式。脉冲模式可设置 1 到 72000 tick 的通断切换间隔，完整周期为该间隔的两倍 |
 | <img width="32" height="32"  alt="item_hub"  src="image/item/item_hub.png" /> | 物品枢纽 | 可视作高速增强版漏斗，既能高速吸收上方容器和散落物，也能向自身朝向一侧的容器快速输出，还支持按 `物品 ID` 进行过滤 |
 | <img width="32" height="32"  alt="logistics_fiber"  src="image/item/logistics_fiber.png" /> | 物流光纤 | 六向自动连线的物流网络节点，会主动识别并接入周围容器与其他光纤，用来搭建大规模自动搬运系统 |
+
+首次获取超凡工作台：先完成首次屠龙，再复活并击败末地战斗系统中的末影龙。若该次击杀判定的玩家未集齐六色寰宇碎片，会在末地中央返回传送门附近生成超凡工作台；若该玩家背包同时持有全部六色碎片，则生成寰宇工作站。奖励类型在龙开始死亡时确定。
 
 # Magnatour
 
@@ -68,9 +70,11 @@
 | <img width="32" height="32"  alt="supreme_furnace"  src="image/item/supreme_furnace.png" /> | Supreme Furnace | Supports vanilla smelting and `Supreme` smelting recipes, greatly improving fuel efficiency and burn speed |
 | <img width="32" height="32"  alt="supreme_reserver"  src="image/item/supreme_reserver.png" /> | Supreme Reverser | After placing a finished item in the left slot, it attempts to trace back the corresponding crafting recipe, displays the possible material layout, and can disassemble the item back into its original ingredients after confirmation |
 | <img width="32" height="32"  alt="supreme_chest"  src="image/item/supreme_chest.png" /> | Supreme Chest | Has more capacity than a vanilla chest and supports triple-chest combinations for extremely large storage |
-| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | Redstone Trigger | Configurable in `Continuous / Pulse` output modes, with a custom frequency from `1` to `72000` ticks. A streamlined tool for redstone timing setups |
+| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | Redstone Trigger | Configurable in Continuous / Pulse modes. Pulse mode switches the output on or off every 1 to 72000 ticks as configured; a full cycle is twice that interval |
 | <img width="32" height="32"  alt="item_hub"  src="image/item/item_hub.png" /> | Item Hub | Can be treated as a high-speed upgraded hopper. It rapidly pulls from containers and loose items above, quickly outputs to the container on the side it faces, and supports filtering by `item ID` |
 | <img width="32" height="32"  alt="logistics_fiber"  src="image/item/logistics_fiber.png" /> | Logistics Fiber | A six-direction auto-connecting logistics network node. It proactively detects and links nearby containers and other fibers, making it suitable for large-scale automated transport systems |
+
+To obtain your first Supreme Worktable, complete the first Ender Dragon fight, then respawn and defeat the dragon managed by the End fight. A Supreme Worktable appears near the central End exit portal unless the player credited with the kill carries all six Universe fragments in their inventory; in that case, a Universe Workstation appears instead. The reward type is determined when the dragon starts dying.
 
 # 偉大な旅
 
@@ -105,9 +109,11 @@
 | <img width="32" height="32"  alt="supreme_furnace"  src="image/item/supreme_furnace.png" /> | Supreme かまど | バニラの精錬と `Supreme` 精錬レシピの両方に対応し、燃料効率と精錬速度を大きく向上させます |
 | <img width="32" height="32"  alt="supreme_reserver"  src="image/item/supreme_reserver.png" /> | Supreme 逆算機 | 完成品を左スロットに入れると、対応するクラフトレシピを逆引きし、候補となる素材配置を表示します。確認後、完成品を元のレシピ素材へ分解できます |
 | <img width="32" height="32"  alt="supreme_chest"  src="image/item/supreme_chest.png" /> | Supreme チェスト | バニラのチェストより大容量で、さらに三連結して超大型チェストを構成できます |
-| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | レッドストーントリガー | `持続 / パルス` の 2 種類の出力モードを設定でき、`1` から `72000` tick まで周波数を自由に指定できます。定時レッドストーン回路を簡略化する便利ブロックです |
+| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | レッドストーントリガー | 持続 / パルスの 2 モードを設定できます。パルスでは 1～72000 tick の間隔で出力のオン・オフを切り替え、1 周期は設定間隔の 2 倍です |
 | <img width="32" height="32"  alt="item_hub"  src="image/item/item_hub.png" /> | アイテムハブ | 高速強化版ホッパーとして扱えます。上部のコンテナや散乱アイテムを高速で吸い込み、自身が向いている側のコンテナへ素早く搬出し、さらに `アイテム ID` によるフィルタリングにも対応します |
 | <img width="32" height="32"  alt="logistics_fiber"  src="image/item/logistics_fiber.png" /> | 物流ファイバー | 六方向に自動接続する物流ネットワークノードで、周囲のコンテナや他のファイバーを自動認識して接続し、大規模な自動搬送システムの構築に使えます |
+
+最初の Supreme 作業台は、初回のエンダードラゴン討伐を済ませた後、エンドの戦闘でドラゴンを復活させて再び倒すことで入手できます。討伐者として判定されたプレイヤーのインベントリに六色の Universe 欠片がすべて揃っていなければ、中央の帰還ポータル付近に Supreme 作業台が生成されます。すべて揃っていれば、代わりに Universe 作業ステーションが生成されます。報酬の種類はドラゴンが死亡を開始した時点で決まります。
 
 # Magnoruta
 
@@ -142,6 +148,8 @@
 | <img width="32" height="32"  alt="supreme_furnace"  src="image/item/supreme_furnace.png" /> | Horno Supremo | Admite tanto la fundición vanilla como las recetas de fundición `Supreme`, mejorando notablemente la eficiencia del combustible y la velocidad de procesado |
 | <img width="32" height="32"  alt="supreme_reserver"  src="image/item/supreme_reserver.png" /> | Desensamblador Supremo | Al colocar un producto terminado en la ranura izquierda, intenta rastrear su receta de fabricación correspondiente, muestra la disposición posible de materiales y, tras confirmarlo, puede desmontar el objeto para devolver sus ingredientes originales |
 | <img width="32" height="32"  alt="supreme_chest"  src="image/item/supreme_chest.png" /> | Cofre Supremo | Tiene más capacidad que un cofre vanilla y además permite combinar tres cofres para formar un cofre gigantesco |
-| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | Disparador de Redstone | Puede configurarse en los modos de salida `Continua / Pulso` y permite personalizar una frecuencia de `1` a `72000` ticks. Es una herramienta simplificada para temporización de redstone |
+| <img width="32" height="32"  alt="redstone_trigger"  src="image/item/redstone_trigger.png" /> | Disparador de Redstone | Admite los modos Continua / Pulso. En Pulso, la salida alterna entre encendido y apagado cada 1 a 72000 ticks según la configuración; un ciclo completo dura el doble del intervalo |
 | <img width="32" height="32"  alt="item_hub"  src="image/item/item_hub.png" /> | Centro de Objetos | Puede verse como una tolva mejorada de alta velocidad. Absorbe rápidamente contenedores y objetos sueltos desde arriba, expulsa con rapidez hacia el contenedor del lado al que apunta y también admite filtrado por `ID de objeto` |
 | <img width="32" height="32"  alt="logistics_fiber"  src="image/item/logistics_fiber.png" /> | Fibra Logística | Un nodo de red logística con conexión automática en seis direcciones. Detecta y conecta de forma activa contenedores cercanos y otras fibras, y sirve para construir sistemas de transporte automatizado a gran escala |
+
+Para conseguir la primera Mesa de Trabajo Suprema, completa la primera lucha contra el dragón y después resucita y derrota al dragón de la batalla del End. La mesa aparece cerca del portal central de salida, salvo que el jugador al que se atribuye la muerte lleve los seis fragmentos universales en su inventario; en ese caso aparece una Estación de Trabajo Universal. El tipo de recompensa se determina cuando el dragón empieza a morir.

@@ -15,6 +15,8 @@
   </tr>
 </table>
 
+使用刷怪蛋召唤后，寰宇守卫不会自动认主。主手右键未认主的守卫即可认主并进入守卫状态，无需消耗物品；主人再次主手右键会解除认主并进入休眠状态。
+
 # Magnatour
 
 ## Friendly-Type Entities
@@ -31,6 +33,8 @@ Universe Guardian is the friendly endgame guardian concept of this mod. It does 
     </td>
   </tr>
 </table>
+
+A guardian summoned with a spawn egg does not automatically acquire an owner. Right-click an unowned guardian with the main hand to claim it and enter guard mode; no item is consumed. The owner can right-click it again with the main hand to release ownership and put it into its sleeping state.
 
 # 偉大な旅
 
@@ -49,6 +53,8 @@ Universe Guardian は、この MOD における終局護衛コンセプトを担
   </tr>
 </table>
 
+スポーンエッグで召喚した守衛には、最初は主人がいません。未所有の守衛をメインハンドで右クリックすると、アイテムを消費せずに主人として登録され、護衛状態になります。主人が再びメインハンドで右クリックすると、所有が解除されて休眠状態になります。
+
 # Magnoruta
 
 ## Entidades amistosas
@@ -65,3 +71,5 @@ Guardián Universal es la entidad amistosa que representa el concepto de guardia
     </td>
   </tr>
 </table>
+
+Un guardián invocado con un huevo no obtiene dueño automáticamente. Haz clic derecho con la mano principal sobre un guardián sin dueño para vincularlo y activar la guardia; no se consume ningún objeto. Su dueño puede repetir la interacción para desvincularlo y dejarlo en estado de reposo.

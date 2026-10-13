@@ -43,7 +43,8 @@
 | [头目类](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Boss) | [怪物类](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Enemy) | [中立类](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Neutral) | [友好类](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Friend) |
 |---|---|---|---|
 | 幽匿巨兽 | 守钟人 | 下界合金傀儡 | 寰宇守卫 |
-| 苍白领主 | 钟灵 | 黑曜石傀儡 | 不可名状之物 |
+| 苍白领主 | 钟灵 | 黑曜石傀儡 | |
+| | | 不可名状之物 | |
 
 ### 注意事项
 
@@ -96,7 +97,8 @@ Current mob overview:
 | [Bosses](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Boss) | [Enemies](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Enemy) | [Neutral](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Neutral) | [Friendly](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Friend) |
 |---|---|---|---|
 | Sculk Behemoth | Bell Keeper | Netherite Golem | Universe Guardian |
-| Pale Lord | Bell Spirit | Obsidian Golem | The Unnameable |
+| Pale Lord | Bell Spirit | Obsidian Golem | |
+| | | The Unnameable | |
 
 ### Notes
 
@@ -149,7 +151,8 @@ Current mob overview:
 | [ボス](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Boss) | [敵対](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Enemy) | [中立](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Neutral) | [友好](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Friend) |
 |---|---|---|---|
 | スカルクの巨獣 | 鐘の番人 | ネザライトゴーレム | 寰宇の守護者 |
-| 蒼白の領主 | 鐘霊 | 黒曜石ゴーレム | 名状しがたきもの |
+| 蒼白の領主 | 鐘霊 | 黒曜石ゴーレム | |
+| | | 名状しがたきもの | |
 
 ### 注意事項
 
@@ -202,7 +205,8 @@ Resumen actual de criaturas del mod:
 | [Jefes](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Boss) | [Enemigos](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Enemy) | [Neutrales](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Neutral) | [Amistosos](https://github.com/roeyqian/Magnatour/wiki/Entity-Type-%E2%80%90-Friend) |
 |---|---|---|---|
 | Bestia de Sculk | Guardián de la Campana | Gólem de Netherita | Guardián Universal |
-| Señor Pálido | Espíritu de la Campana | Gólem de Obsidiana | Lo Innombrable |
+| Señor Pálido | Espíritu de la Campana | Gólem de Obsidiana | |
+| | | Lo Innombrable | |
 
 ### Notas
 
