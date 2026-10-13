@@ -48,7 +48,7 @@
 ### 注意事项
 
 1. 本项目依赖大量 Mixin 注入逻辑以及许多自定义类，兼容性方面可能存在问题。
-2. 本项目 Wiki 以最新版本为基准，因此可能出现旧版本不存在的内容。如果要查看旧版本的信息，请前往 https://xlib.roeyqian.com/wiki/magnatour 。
+2. 本项目 Wiki 以最新版本为基准，因此可能出现旧版本不存在的内容。
 3. 本项目基于 GPL-v3 协议开源，详细信息请查看 `LICENSE`。
 
 # Magnatour
@@ -101,7 +101,7 @@ Current mob overview:
 ### Notes
 
 1. This project relies heavily on Mixin injection logic and many custom classes, so compatibility issues may occur.
-2. The project wiki is based on the latest version, so it may contain content that does not exist in older versions. For information about older versions, please visit https://mylib.roeyqian.com/wiki/magnatour .
+2. The project wiki is based on the latest version, so it may contain content that does not exist in older versions.
 3. This project is open-sourced under the GPL-v3 license. See `LICENSE` for details.
 
 # 偉大な旅
@@ -154,7 +154,7 @@ Current mob overview:
 ### 注意事項
 
 1. このプロジェクトは多数の Mixin 注入ロジックと独自クラスに依存しているため、互換性の問題が発生する可能性があります。
-2. このプロジェクトの Wiki は最新版を基準としているため、旧バージョンには存在しない内容が含まれている場合があります。旧バージョンの情報については、https://mylib.roeyqian.com/wiki/magnatour をご覧ください。
+2. このプロジェクトの Wiki は最新版を基準としているため、旧バージョンには存在しない内容が含まれている場合があります。
 3. このプロジェクトは GPL-v3 ライセンスのもとで公開されています。詳細は `LICENSE` を参照してください。
 
 # Magnoruta
@@ -207,5 +207,5 @@ Resumen actual de criaturas del mod:
 ### Notas
 
 1. Este proyecto depende en gran medida de lógica de inyección con Mixin y de muchas clases personalizadas, por lo que pueden existir problemas de compatibilidad.
-2. La wiki del proyecto toma como referencia la versión más reciente, por lo que puede incluir contenido que no exista en versiones antiguas. Para consultar información sobre versiones antiguas, visita https://mylib.roeyqian.com/wiki/magnatour .
+2. La wiki del proyecto toma como referencia la versión más reciente, por lo que puede incluir contenido que no exista en versiones antiguas..
 3. Este proyecto es de código abierto bajo la licencia GPL-v3. Consulta `LICENSE` para más detalles.
