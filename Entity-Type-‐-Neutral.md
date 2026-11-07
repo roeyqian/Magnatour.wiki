@@ -96,7 +96,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="the_unnameable_thing"  src="image/entity/the_unnameable_thing.png" />
     </td>
     <td valign="top">
-分類不能な異常存在であり、意識も動作も一切持ちません。自ら移動したり対象を追ったりはしませんが、これを直接攻撃しようとした存在は、まず自分自身が与えたダメージの反動を受ける可能性があります。倒すと確定で奇異物質をドロップし、さらに一定確率で核心の紅炎を追加で落とします。
+分類不能な異常存在であり、意識も動作も一切持ちません。自ら移動したり対象を追ったりはしませんが、これを直接攻撃しようとした存在は、まず自分自身が与えたダメージの反動を受ける可能性があります。倒すと確定で奇異なる物質をドロップし、さらに一定確率で核心の紅炎を追加で落とします。
     </td>
   </tr>
 </table>
@@ -109,7 +109,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-泣く黒曜石 4 個を T 字型に組み、その上に Supreme カボチャ頭を 1 個置いて召喚します。黒曜石ゴーレムは重厚寄りの前衛召喚ユニットで、アイアンゴーレムよりはるかに強い正面受け性能と継続近接能力を持ち、中近距離で敵性モブの前進を食い止めるのに適しています。なお、野生の黒曜石ゴーレムはプレイヤーを含むすべての生物エンティティに対して能動的に攻撃します。倒すと一定数の黒曜石または泣く黒曜石を落とすことがあります。
+泣く黒曜石 4 個を T 字型に組み、その上に 至高のカボチャ頭を 1 個置いて召喚します。黒曜石ゴーレムは重厚寄りの前衛召喚ユニットで、アイアンゴーレムよりはるかに強い正面受け性能と継続近接能力を持ち、中近距離で敵性モブの前進を食い止めるのに適しています。なお、野生の黒曜石ゴーレムはプレイヤーを含むすべての生物エンティティに対して能動的に攻撃します。倒すと一定数の黒曜石または泣く黒曜石を落とすことがあります。
     </td>
   </tr>
 </table>
@@ -122,7 +122,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="netherite_golem"  src="image/entity/netherite_golem.png" />
     </td>
     <td valign="top">
-ネザライトブロックと Supreme カボチャ頭によって召喚されます。ネザライトゴーレムは極めて強い正面制圧力と保護能力を兼ね備えています。黒曜石ゴーレムと比べると、攻撃テンポがより速く、押し込み性能も強く、さらにプレイヤーによって召喚された場合は、近くで襲われているプレイヤーを積極的に守り、脅威の発生源に即座に反撃します。同様に鉄インゴットで修理できるため、高強度戦闘における長期護衛としてより適しています。倒すと一定数のネザライトインゴットを落とすことがあります。
+ネザライトブロックと 至高のカボチャ頭によって召喚されます。ネザライトゴーレムは極めて強い正面制圧力と保護能力を兼ね備えています。黒曜石ゴーレムと比べると、攻撃テンポがより速く、押し込み性能も強く、さらにプレイヤーによって召喚された場合は、近くで襲われているプレイヤーを積極的に守り、脅威の発生源に即座に反撃します。同様に鉄インゴットで修理できるため、高強度戦闘における長期護衛としてより適しています。倒すと一定数のネザライトインゴットを落とすことがあります。
     </td>
   </tr>
 </table>
@@ -152,7 +152,7 @@ Una existencia anómala difícil de clasificar, sin conciencia y sin movimiento 
       <img width="220"  alt="obsidian_golem"  src="image/entity/obsidian_golem.png" />
     </td>
     <td valign="top">
-Se invoca colocando 4 bloques de Obsidiana Llorosa en forma de T y 1 Cabeza de Calabaza Suprema encima. El Gólem de Obsidiana es una unidad invocada de primera línea orientada a la resistencia, con una capacidad frontal de absorción de daño y una presencia cuerpo a cuerpo sostenida muy superiores a las de un Gólem de Hierro, por lo que resulta adecuado para frenar el avance de criaturas hostiles a media y corta distancia. Los Gólems de Obsidiana salvajes, por otro lado, atacarán activamente a todas las entidades vivas, incluidos los jugadores. Al morir, puede soltar cierta cantidad de Obsidiana o de Obsidiana Llorosa.
+Se invoca colocando 4 bloques de Obsidiana Llorosa en forma de T y 1 Cabeza de calabaza suprema encima. El Gólem de Obsidiana es una unidad invocada de primera línea orientada a la resistencia, con una capacidad frontal de absorción de daño y una presencia cuerpo a cuerpo sostenida muy superiores a las de un Gólem de Hierro, por lo que resulta adecuado para frenar el avance de criaturas hostiles a media y corta distancia. Los Gólems de Obsidiana salvajes, por otro lado, atacarán activamente a todas las entidades vivas, incluidos los jugadores. Al morir, puede soltar cierta cantidad de Obsidiana o de Obsidiana Llorosa.
     </td>
   </tr>
 </table>
@@ -165,7 +165,7 @@ Se invoca colocando 4 bloques de Obsidiana Llorosa en forma de T y 1 Cabeza de C
       <img width="220"  alt="netherite_golem"  src="image/entity/netherite_golem.png" />
     </td>
     <td valign="top">
-Se invoca con Bloques de Netherita y la Cabeza de Calabaza Suprema. El Gólem de Netherita combina una enorme capacidad de supresión frontal con una gran habilidad de protección. En comparación con el Gólem de Obsidiana, ataca con un ritmo más rápido, empuja con más fuerza y, cuando es invocado por un jugador, protegerá de forma activa a los jugadores cercanos que estén siendo atacados y contraatacará de inmediato a la fuente de la amenaza. También puede repararse con Lingotes de Hierro, por lo que es más adecuado como guardia de larga duración en combates de alta intensidad. Al morir, puede soltar cierta cantidad de Lingotes de Netherita.
+Se invoca con Bloques de Netherita y la Cabeza de calabaza suprema. El Gólem de Netherita combina una enorme capacidad de supresión frontal con una gran habilidad de protección. En comparación con el Gólem de Obsidiana, ataca con un ritmo más rápido, empuja con más fuerza y, cuando es invocado por un jugador, protegerá de forma activa a los jugadores cercanos que estén siendo atacados y contraatacará de inmediato a la fuente de la amenaza. También puede repararse con Lingotes de Hierro, por lo que es más adecuado como guardia de larga duración en combates de alta intensidad. Al morir, puede soltar cierta cantidad de Lingotes de Netherita.
     </td>
   </tr>
 </table>

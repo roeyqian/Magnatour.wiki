@@ -34,7 +34,7 @@
 | <img width="32" height="32"  alt="jigsaw"  src="image/item/jigsaw.png" /> | 拼图方块 | 原版结构拼接工具，在可由 `原始究极方块 + 哭泣的黑曜石 + 寰宇方块` 合成 |
 | <img width="32" height="32"  alt="barrier"  src="image/item/barrier.png" /> | 屏障方块 | 原版不可见阻挡方块，可由 `基岩 + 草方块 + 寰宇方块` 合成 |
 
-首次获取寰宇工作站：完成首次屠龙后，复活并再次击败末地战斗系统中的末影龙；该次击杀判定的玩家需在龙开始死亡时，在背包中同时持有全部六色寰宇碎片。符合条件时，末地中央返回传送门附近会生成寰宇工作站；未满足六色条件则生成超凡工作台。
+首次获取寰宇工作站：完成首次屠龙后，复活并再次击败末地战斗系统中的末影龙；该次击杀判定的玩家需在龙开始死亡时，在背包中同时持有全部六色寰宇碎片。符合条件时，末地中央返回传送门附近会生成寰宇工作站；未满足六色条件则生成超凡合成器。
 
 # Magnatour
 
@@ -72,7 +72,7 @@
 | <img width="32" height="32"  alt="jigsaw"  src="image/item/jigsaw.png" /> | Jigsaw Block | Vanilla's structure assembly tool, craftable from `Primordial Ultimate Block + Crying Obsidian + Universe Block` |
 | <img width="32" height="32"  alt="barrier"  src="image/item/barrier.png" /> | Barrier Block | Vanilla's invisible blocking block, craftable from `Bedrock + Grass Block + Universe Block` |
 
-To obtain your first Universe Workstation, complete the first Ender Dragon fight, then respawn and defeat the dragon managed by the End fight again. The player credited with the kill must carry all six Universe fragments in their inventory when the dragon starts dying. The workstation appears near the central End exit portal; without all six fragments, the reward is a Supreme Worktable.
+To obtain your first Universe Workstation, complete the first Ender Dragon fight, then respawn and defeat the dragon managed by the End fight again. The player credited with the kill must carry all six Universe fragments in their inventory when the dragon starts dying. The workstation appears near the central End exit portal; without all six fragments, the reward is a Supreme Craftable.
 
 # 偉大な旅
 
@@ -110,7 +110,7 @@ To obtain your first Universe Workstation, complete the first Ender Dragon fight
 | <img width="32" height="32"  alt="jigsaw"  src="image/item/jigsaw.png" /> | ジグソーブロック | バニラの構造接続ツールで、`原初究極ブロック + 泣く黒曜石 + Universe ブロック` からクラフトできます |
 | <img width="32" height="32"  alt="barrier"  src="image/item/barrier.png" /> | バリアブロック | バニラの不可視障壁ブロックで、`岩盤 + 草ブロック + Universe ブロック` からクラフトできます |
 
-最初の Universe 作業ステーションは、初回のエンダードラゴン討伐後、エンドの戦闘でドラゴンを復活させて再び倒すことで入手できます。ドラゴンが死亡を開始した時点で、討伐者として判定されたプレイヤーのインベントリに六色の Universe 欠片がすべて必要です。条件を満たすと中央の帰還ポータル付近に生成され、欠片が揃っていなければ Supreme 作業台が生成されます。
+最初の Universe 作業ステーションは、初回のエンダードラゴン討伐後、エンドの戦闘でドラゴンを復活させて再び倒すことで入手できます。ドラゴンが死亡を開始した時点で、討伐者として判定されたプレイヤーのインベントリに六色の Universe 欠片がすべて必要です。条件を満たすと中央の帰還ポータル付近に生成され、欠片が揃っていなければ 至高のクラフト台が生成されます。
 
 # Magnoruta
 
@@ -148,4 +148,4 @@ To obtain your first Universe Workstation, complete the first Ender Dragon fight
 | <img width="32" height="32"  alt="jigsaw"  src="image/item/jigsaw.png" /> | Bloque Rompecabezas | La herramienta vanilla para ensamblar estructuras, fabricable con `Bloque Primordial Definitivo + Obsidiana Llorosa + Bloque Universal` |
 | <img width="32" height="32"  alt="barrier"  src="image/item/barrier.png" /> | Bloque Barrera | El bloque invisible de bloqueo de vanilla, fabricable con `Bedrock + Bloque de Hierba + Bloque Universal` |
 
-Para conseguir la primera Estación de Trabajo Universal, completa la primera lucha contra el dragón y después resucita y vuelve a derrotar al dragón de la batalla del End. El jugador al que se atribuye la muerte debe llevar los seis fragmentos universales en su inventario cuando el dragón empieza a morir. La estación aparece cerca del portal central de salida; sin los seis fragmentos, se obtiene una Mesa de Trabajo Suprema.
+Para conseguir la primera Estación de Trabajo Universal, completa la primera lucha contra el dragón y después resucita y vuelve a derrotar al dragón de la batalla del End. El jugador al que se atribuye la muerte debe llevar los seis fragmentos universales en su inventario cuando el dragón empieza a morir. La estación aparece cerca del portal central de salida; sin los seis fragmentos, se obtiene un Objeto fabricable supremo.

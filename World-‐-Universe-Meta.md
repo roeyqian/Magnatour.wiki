@@ -12,7 +12,7 @@
 
 在主世界或元界，将 12 个寰宇方块摆成四角留空的水平 5×5 外框，并用空手右键逐一点亮，中央即可生成 3×3 的传送门平面。生存模式需在门内连续停留 80 tick（20 TPS 时为 4 秒），创造模式可立即传送。它支持主世界与元界往返，会记录配对落点，并在需要时生成目标侧传送门。
 
-丰收大陆与矿石大陆传送门使用竖直矩形框架，分别由超凡粮草块与超凡宝石块搭建，最小外框为宽 3×高 4（内部宽 1×高 2）。在框内用打火石等方式点火即可激活。可在主世界、元界或对应大陆建造；生存模式需连续停留 80 tick，创造模式立即传送。从主世界或元界进入对应大陆；大陆侧通常返回主世界，若门与元界门已配对且仍有效，则返回配对的元界门。
+丰收大陆与矿石大陆传送门使用竖直矩形框架，分别由丰收方块与矿石方块搭建，最小外框为宽 3×高 4（内部宽 1×高 2）。在框内用打火石等方式点火即可激活。可在主世界、元界或对应大陆建造；生存模式需连续停留 80 tick，创造模式立即传送。从主世界或元界进入对应大陆；大陆侧通常返回主世界，若门与元界门已配对且仍有效，则返回配对的元界门。
 
 # Magnatour
 
@@ -28,7 +28,7 @@ In v26.2-r1, Universe Meta supports its portal to the Overworld, the respective 
 
 In the Overworld or Universe Meta, arrange 12 Universe Blocks into a horizontal 5×5 frame with empty corners and right-click each with an empty hand to light it. A 3×3 portal surface opens in the centre. Survival players must remain inside for 80 ticks (4 seconds at 20 TPS); Creative players teleport immediately. It supports travel in both directions between the Overworld and Meta, remembers paired destinations, and creates a destination-side portal when needed.
 
-Harvest Continent and Ore Continent portals use vertical rectangular frames of Supreme Fodder Blocks and Supreme Gem Blocks respectively. The smallest outer frame is 3 blocks wide and 4 high, enclosing a 1×2 interior. Ignite the interior with flint and steel or another fire source. They can be built in the Overworld, Meta, or the corresponding continent. Survival travel requires 80 consecutive ticks; Creative travel is immediate. They lead from the Overworld or Meta to their continent. Continent-side portals normally return to the Overworld, but return to a paired Meta portal if that link remains valid.
+Harvest Continent and Ore Continent portals use vertical rectangular frames of Harvest Blocks and Ore Blocks respectively. The smallest outer frame is 3 blocks wide and 4 high, enclosing a 1×2 interior. Ignite the interior with flint and steel or another fire source. They can be built in the Overworld, Meta, or the corresponding continent. Survival travel requires 80 consecutive ticks; Creative travel is immediate. They lead from the Overworld or Meta to their continent. Continent-side portals normally return to the Overworld, but return to a paired Meta portal if that link remains valid.
 
 # 偉大な旅
 
@@ -44,7 +44,7 @@ v26.2-r1 の元界では、オーバーワールドへの寰宇元界ポータ�
 
 オーバーワールドまたは元界で、Universe ブロック 12 個を四隅のない水平 5×5 の外枠に並べ、素手の右クリックで順に点灯させると、中央に 3×3 のポータル面が生成されます。サバイバルでは門内に連続 80 tick（20 TPS で 4 秒）留まる必要があり、クリエイティブでは即座に転送されます。オーバーワールドと元界を往復でき、接続先を記録し、必要に応じて到着側のポータルを生成します。
 
-収穫大陸・鉱石大陸への門は、それぞれ Supreme 兵糧ブロック・Supreme 宝石ブロックで作る垂直の長方形です。最小外枠は幅 3×高さ 4、内側は幅 1×高さ 2 です。火打石と打ち金などで内側に火を付けて起動します。オーバーワールド、元界、対応する大陸で作れます。サバイバルでは連続 80 tick、クリエイティブでは即座に転送されます。オーバーワールド・元界から対応大陸へ移動し、大陸側からは通常オーバーワールドへ戻ります。元界の門との有効な接続があれば、その元界の門へ戻ります。
+収穫大陸・鉱石大陸への門は、それぞれ 収穫ブロック・鉱石ブロックで作る垂直の長方形です。最小外枠は幅 3×高さ 4、内側は幅 1×高さ 2 です。火打石と打ち金などで内側に火を付けて起動します。オーバーワールド、元界、対応する大陸で作れます。サバイバルでは連続 80 tick、クリエイティブでは即座に転送されます。オーバーワールド・元界から対応大陸へ移動し、大陸側からは通常オーバーワールドへ戻ります。元界の門との有効な接続があれば、その元界の門へ戻ります。
 
 # Magnoruta
 
@@ -60,4 +60,4 @@ En v26.2-r1, la Meta permite activar su portal al Overworld, los portales corres
 
 En el Overworld o la Meta, coloca 12 Bloques Universales en un marco horizontal de 5×5 con las esquinas vacías y enciéndelos uno a uno con clic derecho y la mano vacía. En el centro aparece un portal de 3×3. En Supervivencia debes permanecer dentro durante 80 ticks seguidos (4 segundos a 20 TPS); en Creativo el viaje es inmediato. Permite ir y volver entre el Overworld y la Meta, recuerda los destinos vinculados y crea un portal de destino cuando hace falta.
 
-Los portales a Continente de la Cosecha y Continente de Mineral usan marcos rectangulares verticales de Bloques de Forraje Supremo y Bloques de Gema Suprema, respectivamente. El marco mínimo mide 3 de ancho por 4 de alto y encierra un interior de 1×2. Enciende el interior con pedernal y acero u otra fuente de fuego. Pueden construirse en el Overworld, la Meta o el continente correspondiente. En Supervivencia requieren 80 ticks seguidos; en Creativo el viaje es inmediato. Desde el Overworld o la Meta llevan al continente. Desde el continente normalmente regresan al Overworld, salvo que exista un vínculo válido con un portal de la Meta, al que regresan entonces.
+Los portales a Continente de la Cosecha y Continente de Mineral usan marcos rectangulares verticales de Bloque de cosecha y Bloque de mineral, respectivamente. El marco mínimo mide 3 de ancho por 4 de alto y encierra un interior de 1×2. Enciende el interior con pedernal y acero u otra fuente de fuego. Pueden construirse en el Overworld, la Meta o el continente correspondiente. En Supervivencia requieren 80 ticks seguidos; en Creativo el viaje es inmediato. Desde el Overworld o la Meta llevan al continente. Desde el continente normalmente regresan al Overworld, salvo que exista un vínculo válido con un portal de la Meta, al que regresan entonces.

@@ -84,7 +84,7 @@ Ore Continent now consists of two large biomes. Its three dense resource layers 
 
 ### ダイヤモンドシティ
 
-`ダイヤモンドシティ` は鉱石大陸におけるもっとも中核的な専用構造物であり、この次元へ入った後に目指すべき明確な探索目標です。防衛は `黒曜石ゴーレム` に支えられ、最初から配置された守衛に加え、プレイヤーが近づくと城内と周辺へ新たな守衛が補充され続けます。ここでは `鉱石コア` と `蒼穹の遠藍` を得られ、前者は Supreme の後続クラフトに、後者は Universe ルートを開く六色の鍵の一つになります。
+`ダイヤモンドシティ` は鉱石大陸におけるもっとも中核的な専用構造物であり、この次元へ入った後に目指すべき明確な探索目標です。防衛は `黒曜石ゴーレム` に支えられ、最初から配置された守衛に加え、プレイヤーが近づくと城内と周辺へ新たな守衛が補充され続けます。ここでは `鉱石の核` と `蒼穹の遠藍` を得られ、前者は Supreme の後続クラフトに、後者は Universe ルートを開く六色の鍵の一つになります。
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 
@@ -116,7 +116,7 @@ El Continente de Mineral ahora tiene dos biomas grandes. En ambos se conservan t
 
 ### Ciudad Diamante
 
-`Ciudad Diamante` es la estructura exclusiva más central del Continente de Mineral y el objetivo de exploración más claro tras entrar en la dimensión. Su defensa depende de los `Gólems de Obsidiana`: ya hay guardias al generarse la estructura y se reponen más dentro y alrededor de la ciudad cuando los jugadores se acercan, manteniendo una presión cuerpo a cuerpo pesada y constante. Aquí se consiguen `Núcleo de Mineral` y `Azul Celeste Lejano`, uno para las recetas posteriores de Suprema y el otro como una de las seis llaves de color de la ruta Universal.
+`Ciudad Diamante` es la estructura exclusiva más central del Continente de Mineral y el objetivo de exploración más claro tras entrar en la dimensión. Su defensa depende de los `Gólems de Obsidiana`: ya hay guardias al generarse la estructura y se reponen más dentro y alrededor de la ciudad cuando los jugadores se acercan, manteniendo una presión cuerpo a cuerpo pesada y constante. Aquí se consiguen `Núcleo de los Minerales` y `Azul Celeste Lejano`, uno para las recetas posteriores de Suprema y el otro como una de las seis llaves de color de la ruta Universal.
 
 <img width="720" alt="diamond_city" src="image/world/diamond_city.png" />
 

@@ -132,7 +132,7 @@ Inside `Golden Clock Tower` exists a stable and clearly defined hostile defense 
 
 `黄金の鐘楼` の内部には、安定して明確な敵対防衛体系が存在しており、その主な脅威は `鐘の番人` と `鐘霊` によって構成されています。`鐘の番人` は正面からの制圧と重厚な防御を象徴し、非常に高い生存力と近接脅威を持ちます。一方、`鐘霊` は高速飛行と継続的な接近妨害によって空中から圧力をかけます。両者は黄金の鐘楼内で絶えず生成され、外から訪れた者たちへ継続的に攻撃を仕掛けます。
 
-`黄金の鐘楼` には 2 つの極めて重要な宝物、`収穫コア` と `烈陽の金輝` が隠されています。前者は一部の Supreme アイテムを合成する中核素材であり、後者は Universe ルートを開く六色の鍵のひとつです。
+`黄金の鐘楼` には 2 つの極めて重要な宝物、`収穫の核` と `烈陽の金輝` が隠されています。前者は一部の Supreme アイテムを合成する中核素材であり、後者は Universe ルートを開く六色の鍵のひとつです。
 
 <img width="720"  alt="gold_bell_tower"  src="image/world/gold_bell_tower.png" />
 
@@ -178,6 +178,6 @@ Inside `Golden Clock Tower` exists a stable and clearly defined hostile defense 
 
 Dentro de `Torre del Reloj Dorada` existe un sistema defensivo hostil estable y bien definido, cuyas amenazas principales provienen de `Guardián de la Campana` y `Espíritu de la Campana`. `Guardián de la Campana` representa la supresión frontal y la defensa pesada, con una capacidad de supervivencia extremadamente alta y una fuerte amenaza cuerpo a cuerpo; `Espíritu de la Campana`, por su parte, genera presión aérea mediante vuelo veloz y acoso constante a corta distancia. Ambos siguen apareciendo dentro de la Torre del Reloj Dorada y continúan atacando sin descanso a los forasteros.
 
-`Torre del Reloj Dorada` guarda dos tesoros de importancia crítica: `Núcleo de Cosecha` y `Resplandor Dorado Solar`. Uno es un material central para fabricar ciertos objetos Supreme, y el otro es una de las seis llaves de color que desbloquean la línea Universe.
+`Torre del Reloj Dorada` guarda dos tesoros de importancia crítica: `Núcleo de la Cosecha` y `Resplandor Dorado Solar`. Uno es un material central para fabricar ciertos objetos Supreme, y el otro es una de las seis llaves de color que desbloquean la línea Universe.
 
 <img width="720"  alt="gold_bell_tower"  src="image/world/gold_bell_tower.png" />

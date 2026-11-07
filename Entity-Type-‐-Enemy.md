@@ -70,7 +70,7 @@ Bell Spirit has extremely high mobility, is unaffected by gravity, and is except
       <img width="220"  alt="bell_ringer"  src="image/entity/bell_ringer.png" />
     </td>
     <td valign="top">
-鐘の番人は正面からの制圧に寄った近接ユニットで、高い生存力と安定した接近火力によって脅威を構成します。特別に複雑なギミックは持ちませんが、動きは決して鈍くなく、一度接近すると執拗に追い続けるため、プレイヤーが優先して処理すべき前衛敵として適しています。倒すと確定でネザライトの欠片をドロップし、さらに一定確率で収穫コアを追加で落とします。
+鐘の番人は正面からの制圧に寄った近接ユニットで、高い生存力と安定した接近火力によって脅威を構成します。特別に複雑なギミックは持ちませんが、動きは決して鈍くなく、一度接近すると執拗に追い続けるため、プレイヤーが優先して処理すべき前衛敵として適しています。倒すと確定でネザライトの欠片をドロップし、さらに一定確率で収穫の核を追加で落とします。
     </td>
   </tr>
 </table>
@@ -83,7 +83,7 @@ Bell Spirit has extremely high mobility, is unaffected by gravity, and is except
       <img width="220"  alt="bell_soul"  src="image/entity/bell_soul.png" />
     </td>
     <td valign="top">
-鐘霊は非常に高い機動力を持ち、重力の影響を受けず、とても厄介な存在です。素早く対象へ張り付き、継続的に嫌がらせを仕掛けてきます。鐘の番人のような正面制圧とは異なり、こちらは立ち位置の崩しや戦闘テンポの乱しに寄っており、他の敵対ユニットと同時に出現すると、戦闘処理の圧力を大きく引き上げることがよくあります。倒すと確定でファントムの皮膜をドロップし、さらに一定確率で収穫コアを追加で落とします。
+鐘霊は非常に高い機動力を持ち、重力の影響を受けず、とても厄介な存在です。素早く対象へ張り付き、継続的に嫌がらせを仕掛けてきます。鐘の番人のような正面制圧とは異なり、こちらは立ち位置の崩しや戦闘テンポの乱しに寄っており、他の敵対ユニットと同時に出現すると、戦闘処理の圧力を大きく引き上げることがよくあります。倒すと確定でファントムの皮膜をドロップし、さらに一定確率で収穫の核を追加で落とします。
     </td>
   </tr>
 </table>
@@ -100,7 +100,7 @@ Bell Spirit has extremely high mobility, is unaffected by gravity, and is except
       <img width="220"  alt="bell_ringer"  src="image/entity/bell_ringer.png" />
     </td>
     <td valign="top">
-Guardián de la Campana es una unidad cuerpo a cuerpo orientada a la supresión frontal, que representa una amenaza gracias a su buena supervivencia y a un daño constante a corta distancia. No tiene mecánicas especialmente complejas, pero no se mueve despacio, y una vez que se acerca seguirá persiguiendo al objetivo, por lo que encaja bien como enemigo de primera línea que el jugador debería priorizar. Al morir, deja siempre Fragmentos de Netherita, y además puede soltar Núcleo de Cosecha con cierta probabilidad.
+Guardián de la Campana es una unidad cuerpo a cuerpo orientada a la supresión frontal, que representa una amenaza gracias a su buena supervivencia y a un daño constante a corta distancia. No tiene mecánicas especialmente complejas, pero no se mueve despacio, y una vez que se acerca seguirá persiguiendo al objetivo, por lo que encaja bien como enemigo de primera línea que el jugador debería priorizar. Al morir, deja siempre Fragmentos de Netherita, y además puede soltar Núcleo de la Cosecha con cierta probabilidad.
     </td>
   </tr>
 </table>
@@ -113,7 +113,7 @@ Guardián de la Campana es una unidad cuerpo a cuerpo orientada a la supresión 
       <img width="220"  alt="bell_soul"  src="image/entity/bell_soul.png" />
     </td>
     <td valign="top">
-Espíritu de la Campana tiene una movilidad extremadamente alta, no se ve afectado por la gravedad y resulta especialmente molesto, ya que puede pegarse al objetivo con rapidez y mantener un acoso constante. En comparación con la supresión frontal del Guardián de la Campana, se orienta más a desordenar la posición y romper el ritmo del combate. Si aparece junto a otras unidades hostiles, suele aumentar de forma evidente la presión de gestión durante la pelea. Al morir, deja siempre Membrana de Fantasma, y además puede soltar Núcleo de Cosecha con cierta probabilidad.
+Espíritu de la Campana tiene una movilidad extremadamente alta, no se ve afectado por la gravedad y resulta especialmente molesto, ya que puede pegarse al objetivo con rapidez y mantener un acoso constante. En comparación con la supresión frontal del Guardián de la Campana, se orienta más a desordenar la posición y romper el ritmo del combate. Si aparece junto a otras unidades hostiles, suele aumentar de forma evidente la presión de gestión durante la pelea. Al morir, deja siempre Membrana de Fantasma, y además puede soltar Núcleo de la Cosecha con cierta probabilidad.
     </td>
   </tr>
 </table>
