@@ -2,8 +2,6 @@
 
 ## 超凡方块类
 
-> 本页的物品名称、配方与机制以 `v26.3-alpha` 为准；材料列表概述所需种类，具体数量与摆法请查看对应合成器的配方书。
-
 ### 自然与资源方块
 
 | Icon | 方块名 | 描述 |
@@ -19,17 +17,17 @@
 | <img width="32" height="32"  alt="golden_planks"  src="image/item/golden_planks.png" /> | 黄金木板 | 黄金树木材的基础建材，可由多种黄金木系方块拆解合成 |
 | <img width="32" height="32"  alt="golden_leaves"  src="image/item/golden_leaves.png" /> | 黄金树叶 | 一棵树上最值钱的部分之一，破坏时有概率掉 `金苹果`、`附魔金苹果`，并有一定概率返还 `黄金树苗` |
 | <img width="32" height="32"  alt="golden_sapling"  src="image/item/golden_sapling.png" /> | 黄金树苗 | 可长成黄金树，主要通过破坏 `黄金树叶` 获取，是黄金木材与金苹果农场的起点 |
-| — | 黄金楼梯 | 由 6 个黄金木板合成 4 个楼梯 |
-| — | 黄金台阶 | 由 3 个黄金木板合成 6 个台阶 |
-| — | 黄金栅栏 | 由 4 个黄金木板与 2 根木棍合成 3 个栅栏 |
-| — | 黄金栅栏门 | 由 2 个黄金木板与 4 根木棍合成 1 个栅栏门 |
-| — | 黄金门 | 由 6 个黄金木板合成 3 扇门 |
-| — | 黄金活板门 | 由 6 个黄金木板合成 2 个活板门 |
-| — | 黄金压力板 | 由 2 个黄金木板合成 1 个压力板 |
-| — | 黄金按钮 | 由 1 个黄金木板合成 1 个按钮 |
-| — | 黄金告示牌 | 由 6 个黄金木板与 1 根木棍合成 3 个告示牌 |
-| — | 黄金悬挂式告示牌 | 由 6 个去皮黄金原木／去皮黄金木与 2 条铁链合成 6 个悬挂式告示牌 |
-| — | 黄金木展示架 | 由 6 个去皮黄金原木／去皮黄金木合成 6 个展示架 |
+| <img width="32" height="32"  alt="golden_stairs"  src="image/item/golden_stairs.png" /> | 黄金楼梯 | 由 6 个黄金木板合成 4 个楼梯 |
+| <img width="32" height="32"  alt="golden_slab"  src="image/item/golden_slab.png" /> | 黄金台阶 | 由 3 个黄金木板合成 6 个台阶 |
+| <img width="32" height="32"  alt="golden_fence"  src="image/item/golden_fence.png" /> | 黄金栅栏 | 由 4 个黄金木板与 2 根木棍合成 3 个栅栏 |
+| <img width="32" height="32"  alt="golden_fence_gate"  src="image/item/golden_fence_gate.png" /> | 黄金栅栏门 | 由 2 个黄金木板与 4 根木棍合成 1 个栅栏门 |
+| <img width="32" height="32"  alt="golden_door"  src="image/item/golden_door.png" /> | 黄金门 | 由 6 个黄金木板合成 3 扇门 |
+| <img width="32" height="32"  alt="golden_trapdoor"  src="image/item/golden_trapdoor.png" /> | 黄金活板门 | 由 6 个黄金木板合成 2 个活板门 |
+| <img width="32" height="32"  alt="golden_pressure_plate"  src="image/item/golden_pressure_plate.png" /> | 黄金压力板 | 由 2 个黄金木板合成 1 个压力板 |
+| <img width="32" height="32"  alt="golden_button"  src="image/item/golden_button.png" /> | 黄金按钮 | 由 1 个黄金木板合成 1 个按钮 |
+| <img width="32" height="32"  alt="golden_sign"  src="image/item/golden_sign.png" /> | 黄金告示牌 | 由 6 个黄金木板与 1 根木棍合成 3 个告示牌 |
+| <img width="32" height="32"  alt="golden_hanging_sign"  src="image/item/golden_hanging_sign.png" /> | 黄金悬挂式告示牌 | 由 6 个去皮黄金原木／去皮黄金木与 2 条铁链合成 6 个悬挂式告示牌 |
+| <img width="32" height="32"  alt="golden_shelf"  src="image/item/golden_shelf.png" /> | 黄金木展示架 | 由 6 个去皮黄金原木／去皮黄金木合成 6 个展示架 |
 | <img width="32" height="32"  alt="supreme_gem_block"  src="image/item/supreme_gem_block.png" /> | 矿石方块 | 由 `黑曜石 + 远古残骸 + 超凡核心` 合成，既是 `矿石大陆传送门` 的框架材料，也是召唤 `幽匿巨兽` 的结构材料 |
 | <img width="32" height="32"  alt="supreme_fodder_block"  src="image/item/supreme_fodder_block.png" /> | 丰收方块 | 由 `干草块 + 蜂巢块 + 超凡核心` 合成，既是 `丰收大陆传送门` 的框架材料，也是召唤 `苍白领主` 的结构材料 |
 | <img width="32" height="32"  alt="chunk_tnt"  src="image/item/chunk_tnt.png" /> | 区块TNT | 一种完全不讲道理的特殊 TNT，点燃后将直接清空所在区块的所有方块，并对区块内所有实体造成大幅伤害 |
@@ -54,8 +52,6 @@
 
 ## Supreme Blocks
 
-> Names, recipes and mechanics on this page target `v26.3-alpha`. Ingredient lists summarize the required types; use the relevant crafting station's recipe book for exact counts and layouts.
-
 ### Natural and Resource Blocks
 
 | Icon | Block | Description |
@@ -71,17 +67,17 @@
 | <img width="32" height="32"  alt="golden_planks"  src="image/item/golden_planks.png" /> | Golden Planks | The basic building material from Golden Tree wood, craftable by breaking down several Golden wood-family blocks |
 | <img width="32" height="32"  alt="golden_leaves"  src="image/item/golden_leaves.png" /> | Golden Leaves | One of the most valuable parts of the tree. Breaking it has a chance to drop `Golden Apple` or `Enchanted Golden Apple`, and also a chance to return a `Golden Sapling` |
 | <img width="32" height="32"  alt="golden_sapling"  src="image/item/golden_sapling.png" /> | Golden Sapling | Can grow into a Golden Tree. Mainly obtained by breaking `Golden Leaves`, and serves as the starting point for Golden wood and golden apple farms |
-| — | Golden Stairs | 6 Golden Planks craft 4 stairs |
-| — | Golden Slab | 3 Golden Planks craft 6 slabs |
-| — | Golden Fence | 4 Golden Planks and 2 Sticks craft 3 fences |
-| — | Golden Fence Gate | 2 Golden Planks and 4 Sticks craft 1 fence gate |
-| — | Golden Door | 6 Golden Planks craft 3 doors |
-| — | Golden Trapdoor | 6 Golden Planks craft 2 trapdoors |
-| — | Golden Pressure Plate | 2 Golden Planks craft 1 pressure plate |
-| — | Golden Button | 1 Golden Plank crafts 1 button |
-| — | Golden Sign | 6 Golden Planks and 1 Stick craft 3 signs |
-| — | Golden Hanging Sign | 6 Stripped Golden Logs/Wood and 2 Iron Chains craft 6 hanging signs |
-| — | Golden Shelf | 6 Stripped Golden Logs/Wood craft 6 shelves |
+| <img width="32" height="32"  alt="golden_stairs"  src="image/item/golden_stairs.png" /> | Golden Stairs | 6 Golden Planks craft 4 stairs |
+| <img width="32" height="32"  alt="golden_slab"  src="image/item/golden_slab.png" /> | Golden Slab | 3 Golden Planks craft 6 slabs |
+| <img width="32" height="32"  alt="golden_fence"  src="image/item/golden_fence.png" /> | Golden Fence | 4 Golden Planks and 2 Sticks craft 3 fences |
+| <img width="32" height="32"  alt="golden_fence_gate"  src="image/item/golden_fence_gate.png" /> | Golden Fence Gate | 2 Golden Planks and 4 Sticks craft 1 fence gate |
+| <img width="32" height="32"  alt="golden_door"  src="image/item/golden_door.png" /> | Golden Door | 6 Golden Planks craft 3 doors |
+| <img width="32" height="32"  alt="golden_trapdoor"  src="image/item/golden_trapdoor.png" /> | Golden Trapdoor | 6 Golden Planks craft 2 trapdoors |
+| <img width="32" height="32"  alt="golden_pressure_plate"  src="image/item/golden_pressure_plate.png" /> | Golden Pressure Plate | 2 Golden Planks craft 1 pressure plate |
+| <img width="32" height="32"  alt="golden_button"  src="image/item/golden_button.png" /> | Golden Button | 1 Golden Plank crafts 1 button |
+| <img width="32" height="32"  alt="golden_sign"  src="image/item/golden_sign.png" /> | Golden Sign | 6 Golden Planks and 1 Stick craft 3 signs |
+| <img width="32" height="32"  alt="golden_hanging_sign"  src="image/item/golden_hanging_sign.png" /> | Golden Hanging Sign | 6 Stripped Golden Logs/Wood and 2 Iron Chains craft 6 hanging signs |
+| <img width="32" height="32"  alt="golden_shelf"  src="image/item/golden_shelf.png" /> | Golden Shelf | 6 Stripped Golden Logs/Wood craft 6 shelves |
 | <img width="32" height="32"  alt="supreme_gem_block"  src="image/item/supreme_gem_block.png" /> | Ore Block | Crafted from `Obsidian + Ancient Debris + Supreme Core`. It is both the frame material for the `Ore Continent Portal` and a structural material for summoning the `Sculk Behemoth` |
 | <img width="32" height="32"  alt="supreme_fodder_block"  src="image/item/supreme_fodder_block.png" /> | Harvest Block | Crafted from `Hay Bale + Honeycomb Block + Supreme Core`. It is both the frame material for the `Harvest Continent Portal` and a structural material for summoning the `Pale Lord` |
 | <img width="32" height="32"  alt="chunk_tnt"  src="image/item/chunk_tnt.png" /> | Chunk TNT | A completely unreasonable special TNT. Once ignited, it directly clears every block in the current chunk and deals massive damage to all entities inside it |
@@ -106,8 +102,6 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 
 ## 至高のブロック類
 
-> 名称・レシピ・仕様は `v26.3-alpha` 基準です。素材一覧は必要な種類の概要であり、正確な個数と配置は対応するクラフト台のレシピ本で確認してください。
-
 ### 自然・資源ブロック
 
 | Icon | ブロック名 | 説明 |
@@ -123,17 +117,17 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 | <img width="32" height="32"  alt="golden_planks"  src="image/item/golden_planks.png" /> | 黄金の板材 | 黄金樹木材の基本建材で、複数の黄金木系ブロックを分解してクラフトできます |
 | <img width="32" height="32"  alt="golden_leaves"  src="image/item/golden_leaves.png" /> | 黄金の葉 | 一本の木の中でも特に価値の高い部分の一つで、破壊時に `金のリンゴ` や `エンチャントされた金のリンゴ` をドロップする可能性があり、さらに一定確率で `黄金の苗木` も返ってきます |
 | <img width="32" height="32"  alt="golden_sapling"  src="image/item/golden_sapling.png" /> | 黄金の苗木 | 黄金樹へ成長する苗木です。主に `黄金の葉` の破壊で入手でき、黄金木材と金のリンゴ農場の出発点になります |
-| — | 黄金の階段 | 黄金の板材 6 個から階段 4 個をクラフトします |
-| — | 黄金のハーフブロック | 黄金の板材 3 個からハーフブロック 6 個をクラフトします |
-| — | 黄金のフェンス | 黄金の板材 4 個と棒 2 本からフェンス 3 個をクラフトします |
-| — | 黄金のフェンスゲート | 黄金の板材 2 個と棒 4 本からフェンスゲート 1 個をクラフトします |
-| — | 黄金のドア | 黄金の板材 6 個からドア 3 枚をクラフトします |
-| — | 黄金のトラップドア | 黄金の板材 6 個からトラップドア 2 枚をクラフトします |
-| — | 黄金の感圧板 | 黄金の板材 2 個から感圧板 1 個をクラフトします |
-| — | 黄金のボタン | 黄金の板材 1 個からボタン 1 個をクラフトします |
-| — | 黄金の看板 | 黄金の板材 6 個と棒 1 本から看板 3 枚をクラフトします |
-| — | 黄金の吊り看板 | 樹皮を剥いだ黄金の原木・木 6 個と鉄の鎖 2 本から吊り看板 6 枚をクラフトします |
-| — | 黄金の棚 | 樹皮を剥いだ黄金の原木・木 6 個から棚 6 個をクラフトします |
+| <img width="32" height="32"  alt="golden_stairs"  src="image/item/golden_stairs.png" /> | 黄金の階段 | 黄金の板材 6 個から階段 4 個をクラフトします |
+| <img width="32" height="32"  alt="golden_slab"  src="image/item/golden_slab.png" /> | 黄金のハーフブロック | 黄金の板材 3 個からハーフブロック 6 個をクラフトします |
+| <img width="32" height="32"  alt="golden_fence"  src="image/item/golden_fence.png" /> | 黄金のフェンス | 黄金の板材 4 個と棒 2 本からフェンス 3 個をクラフトします |
+| <img width="32" height="32"  alt="golden_fence_gate"  src="image/item/golden_fence_gate.png" /> | 黄金のフェンスゲート | 黄金の板材 2 個と棒 4 本からフェンスゲート 1 個をクラフトします |
+| <img width="32" height="32"  alt="golden_door"  src="image/item/golden_door.png" /> | 黄金のドア | 黄金の板材 6 個からドア 3 枚をクラフトします |
+| <img width="32" height="32"  alt="golden_trapdoor"  src="image/item/golden_trapdoor.png" /> | 黄金のトラップドア | 黄金の板材 6 個からトラップドア 2 枚をクラフトします |
+| <img width="32" height="32"  alt="golden_pressure_plate"  src="image/item/golden_pressure_plate.png" /> | 黄金の感圧板 | 黄金の板材 2 個から感圧板 1 個をクラフトします |
+| <img width="32" height="32"  alt="golden_button"  src="image/item/golden_button.png" /> | 黄金のボタン | 黄金の板材 1 個からボタン 1 個をクラフトします |
+| <img width="32" height="32"  alt="golden_sign"  src="image/item/golden_sign.png" /> | 黄金の看板 | 黄金の板材 6 個と棒 1 本から看板 3 枚をクラフトします |
+| <img width="32" height="32"  alt="golden_hanging_sign"  src="image/item/golden_hanging_sign.png" /> | 黄金の吊り看板 | 樹皮を剥いだ黄金の原木・木 6 個と鉄の鎖 2 本から吊り看板 6 枚をクラフトします |
+| <img width="32" height="32"  alt="golden_shelf"  src="image/item/golden_shelf.png" /> | 黄金の棚 | 樹皮を剥いだ黄金の原木・木 6 個から棚 6 個をクラフトします |
 | <img width="32" height="32"  alt="supreme_gem_block"  src="image/item/supreme_gem_block.png" /> | 鉱石ブロック | `黒曜石 + 古代の残骸 + 至高の核` でクラフトされ、`鉱石大陸ポータル` のフレーム材であると同時に、`スカルクの巨獣` 召喚構造の素材でもあります |
 | <img width="32" height="32"  alt="supreme_fodder_block"  src="image/item/supreme_fodder_block.png" /> | 収穫ブロック | `干し草の俵 + ハニカムブロック + 至高の核` でクラフトされ、`収穫大陸ポータル` のフレーム材であると同時に、`蒼白の領主` 召喚構造の素材でもあります |
 | <img width="32" height="32"  alt="chunk_tnt"  src="image/item/chunk_tnt.png" /> | チャンクTNT | 完全に理不尽な特殊 TNT で、点火するとそのチャンク内のすべてのブロックを直接消去し、チャンク内の全エンティティに大ダメージを与えます |
@@ -158,8 +152,6 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 
 ## Bloques Supremos
 
-> Los nombres, recetas y mecánicas corresponden a `v26.3-alpha`. Las listas resumen los tipos de ingredientes; consulta el libro de recetas de la estación correspondiente para cantidades y posiciones exactas.
-
 ### Bloques naturales y de recursos
 
 | Icon | Bloque | Descripción |
@@ -175,17 +167,17 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 | <img width="32" height="32"  alt="golden_planks"  src="image/item/golden_planks.png" /> | Tablones dorados | El material de construcción básico de la madera del Árbol Dorado, obtenible al descomponer varios bloques de la familia de madera dorada |
 | <img width="32" height="32"  alt="golden_leaves"  src="image/item/golden_leaves.png" /> | Hojas doradas | Una de las partes más valiosas del árbol. Al romperlas, pueden soltar `Manzana Dorada` o `Manzana Dorada Encantada`, y también tienen cierta probabilidad de devolver un `Brote dorado` |
 | <img width="32" height="32"  alt="golden_sapling"  src="image/item/golden_sapling.png" /> | Brote dorado | Puede crecer hasta convertirse en un Árbol Dorado. Se obtiene principalmente al romper `Hojas doradas` y es el punto de partida para granjas de madera dorada y manzanas doradas |
-| — | Escaleras de madera dorada | 6 tablones dorados producen 4 escaleras |
-| — | Losa de madera dorada | 3 tablones dorados producen 6 losas |
-| — | Valla de madera dorada | 4 tablones dorados y 2 palos producen 3 vallas |
-| — | Puerta de valla de madera dorada | 2 tablones dorados y 4 palos producen 1 puerta de valla |
-| — | Puerta de madera dorada | 6 tablones dorados producen 3 puertas |
-| — | Trampilla de madera dorada | 6 tablones dorados producen 2 trampillas |
-| — | Placa de presión de madera dorada | 2 tablones dorados producen 1 placa de presión |
-| — | Botón de madera dorada | 1 tablón dorado produce 1 botón |
-| — | Cartel de madera dorada | 6 tablones dorados y 1 palo producen 3 carteles |
-| — | Cartel colgante de madera dorada | 6 troncos o maderas doradas sin corteza y 2 cadenas de hierro producen 6 carteles colgantes |
-| — | Estante de madera dorada | 6 troncos o maderas doradas sin corteza producen 6 estantes |
+| <img width="32" height="32"  alt="golden_stairs"  src="image/item/golden_stairs.png" /> | Escaleras de madera dorada | 6 tablones dorados producen 4 escaleras |
+| <img width="32" height="32"  alt="golden_slab"  src="image/item/golden_slab.png" /> | Losa de madera dorada | 3 tablones dorados producen 6 losas |
+| <img width="32" height="32"  alt="golden_fence"  src="image/item/golden_fence.png" /> | Valla de madera dorada | 4 tablones dorados y 2 palos producen 3 vallas |
+| <img width="32" height="32"  alt="golden_fence_gate"  src="image/item/golden_fence_gate.png" /> | Puerta de valla de madera dorada | 2 tablones dorados y 4 palos producen 1 puerta de valla |
+| <img width="32" height="32"  alt="golden_door"  src="image/item/golden_door.png" /> | Puerta de madera dorada | 6 tablones dorados producen 3 puertas |
+| <img width="32" height="32"  alt="golden_trapdoor"  src="image/item/golden_trapdoor.png" /> | Trampilla de madera dorada | 6 tablones dorados producen 2 trampillas |
+| <img width="32" height="32"  alt="golden_pressure_plate"  src="image/item/golden_pressure_plate.png" /> | Placa de presión de madera dorada | 2 tablones dorados producen 1 placa de presión |
+| <img width="32" height="32"  alt="golden_button"  src="image/item/golden_button.png" /> | Botón de madera dorada | 1 tablón dorado produce 1 botón |
+| <img width="32" height="32"  alt="golden_sign"  src="image/item/golden_sign.png" /> | Cartel de madera dorada | 6 tablones dorados y 1 palo producen 3 carteles |
+| <img width="32" height="32"  alt="golden_hanging_sign"  src="image/item/golden_hanging_sign.png" /> | Cartel colgante de madera dorada | 6 troncos o maderas doradas sin corteza y 2 cadenas de hierro producen 6 carteles colgantes |
+| <img width="32" height="32"  alt="golden_shelf"  src="image/item/golden_shelf.png" /> | Estante de madera dorada | 6 troncos o maderas doradas sin corteza producen 6 estantes |
 | <img width="32" height="32"  alt="supreme_gem_block"  src="image/item/supreme_gem_block.png" /> | Bloque de mineral | Se fabrica con `Obsidiana + Escombros Ancestrales + Núcleo Supremo`. Es tanto el material del marco del `Portal del Continente de Mineral` como un material estructural para invocar a la `Bestia de Sculk` |
 | <img width="32" height="32"  alt="supreme_fodder_block"  src="image/item/supreme_fodder_block.png" /> | Bloque de cosecha | Se fabrica con `Paca de Heno + Bloque de Panal + Núcleo Supremo`. Es tanto el material del marco del `Portal del Continente de la Cosecha` como un material estructural para invocar al `Señor Pálido` |
 | <img width="32" height="32"  alt="chunk_tnt"  src="image/item/chunk_tnt.png" /> | TNT de chunk | Un TNT especial completamente absurdo. Al encenderse, elimina directamente todos los bloques del chunk actual y causa gran daño a todas las entidades que se encuentren dentro |

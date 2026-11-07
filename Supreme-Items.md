@@ -2,8 +2,6 @@
 
 ## 超凡物品类
 
-> 本页的物品名称、配方与机制以 `v26.3-alpha` 为准；材料列表概述所需种类，具体数量与摆法请查看对应合成器的配方书。
-
 ### 材料与消耗品
 
 | Icon | 物品名 | 描述 |
@@ -36,7 +34,7 @@
 | Icon | 物品名 | 描述 |
 |---|---|---|
 | <img width="32" height="32"  alt="supreme_sword"  src="image/item/supreme_sword.png" /> | 帝王剑 | 由 `财富结晶 + 财富金属 + 烈焰棒` 合成的帝王系列剑；伤害类附魔的加算伤害效果按原值的 10 倍生效，仍遵循原附魔的目标条件 |
-| — | 帝王弓 | 由 `财富金属 + 财富结晶 + 线` 合成，蓄力速度与箭矢初速度均为原版弓的 2 倍；最短有效蓄力为 2 tick，未附魔的最低有效射击伤害约为 100，仍使用箭矢并遵循原版弓的附魔规则 |
+| <img width="32" height="32"  alt="emperor_bow"  src="image/item/emperor_bow.png" /> | 帝王弓 | 由 `财富金属 + 财富结晶 + 线` 合成，蓄力速度与箭矢初速度均为原版弓的 2 倍；最短有效蓄力为 2 tick，未附魔的最低有效射击伤害约为 100，仍使用箭矢并遵循原版弓的附魔规则 |
 | <img width="32" height="32"  alt="supreme_axe"  src="image/item/supreme_axe.png" /> | 帝王斧镐 | 由 `财富结晶 + 财富金属 + 烈焰棒 + 旋风棒` 合成，合并原超凡斧与超凡镐，兼具斧和镐的采掘能力；效率附魔的采掘效率加成与伤害附魔的加算伤害效果均按原值的 10 倍生效 |
 | <img width="32" height="32"  alt="supreme_shovel"  src="image/item/supreme_shovel.png" /> | 帝王锹 | 由 `财富结晶 + 烈焰棒 + 旋风棒` 合成；效率附魔的采掘效率加成与伤害附魔的加算伤害效果均按原值的 10 倍生效 |
 | <img width="32" height="32"  alt="supreme_hoe"  src="image/item/supreme_hoe.png" /> | 帝王锄 | 由 `财富结晶 + 财富金属 + 烈焰棒 + 旋风棒` 合成；效率附魔的采掘效率加成与伤害附魔的加算伤害效果均按原值的 10 倍生效 |
@@ -45,7 +43,7 @@
 | <img width="32" height="32"  alt="supreme_leggings"  src="image/item/supreme_leggings.png" /> | 帝王护腿 | 由 `财富金属` 合成；护甲值 6，提供随附魔总等级成长的额外减伤，详见下表 |
 | <img width="32" height="32"  alt="supreme_boots"  src="image/item/supreme_boots.png" /> | 帝王靴子 | 由 `财富金属` 合成；护甲值 2，提供随附魔总等级成长的额外减伤，详见下表 |
 | <img width="32" height="32"  alt="supreme_mobile"  src="image/item/supreme_mobile.png" /> | 镜像手机 | 由 `财富结晶 + 财富金属 + 烈焰棒 + 旋风棒` 合成，默认按 `M` 切换模式。模式 `1`：右键识别具有界面且不带方块实体的功能方块；模式 `0`：使用手机打开所记录方块的便携模拟界面 |
-| — | 星图 | 由 `财富结晶 + 财富金属 + 末影之眼 + 地图` 合成。使用后显示当前维度约 Y=64 高度的群系预测图，可查看尚未生成区域的群系；拖动平移、滚轮缩放，也可一键回到玩家位置。它不是地表建筑地图 |
+| <img width="32" height="32"  alt="star_atlas"  src="image/item/star_atlas.png" /> | 星图 | 由 `财富结晶 + 财富金属 + 末影之眼 + 地图` 合成。使用后显示当前维度约 Y=64 高度的群系预测图，可查看尚未生成区域的群系；拖动平移、滚轮缩放，也可一键回到玩家位置。它不是地表建筑地图 |
 
 ### 帝王护甲的额外减伤
 
@@ -63,8 +61,6 @@
 # Magnatour
 
 ## Supreme Items
-
-> Names, recipes and mechanics on this page target `v26.3-alpha`. Ingredient lists summarize the required types; use the relevant crafting station's recipe book for exact counts and layouts.
 
 ### Materials and Consumables
 
@@ -98,7 +94,7 @@
 | Icon | Item | Description |
 |---|---|---|
 | <img width="32" height="32"  alt="supreme_sword"  src="image/item/supreme_sword.png" /> | Emperor Sword | Crafted from `Fortune Crystal + Fortune Metal + Blaze Rod`. Additive damage enchantment effects are amplified to 10 times their normal value while retaining their original target conditions |
-| — | Emperor Bow | Crafted from `Fortune Metal + Fortune Crystal + String`. Draw speed and arrow launch speed are twice those of a vanilla bow. The shortest valid draw is 2 ticks, with about 100 damage for the weakest unenchanted shot; ammunition and bow enchantments follow vanilla rules |
+| <img width="32" height="32"  alt="emperor_bow"  src="image/item/emperor_bow.png" /> | Emperor Bow | Crafted from `Fortune Metal + Fortune Crystal + String`. Draw speed and arrow launch speed are twice those of a vanilla bow. The shortest valid draw is 2 ticks, with about 100 damage for the weakest unenchanted shot; ammunition and bow enchantments follow vanilla rules |
 | <img width="32" height="32"  alt="supreme_axe"  src="image/item/supreme_axe.png" /> | Emperor Axe-Pickaxe | Crafted from `Fortune Crystal + Fortune Metal + Blaze Rod + Breeze Rod`. Replaces the old Supreme Axe and Pickaxe and combines both mining functions. Efficiency mining bonuses and additive damage enchantment effects are amplified to 10 times their normal values |
 | <img width="32" height="32"  alt="supreme_shovel"  src="image/item/supreme_shovel.png" /> | Emperor Shovel | Crafted from `Fortune Crystal + Blaze Rod + Breeze Rod`. Efficiency mining bonuses and additive damage enchantment effects are amplified to 10 times their normal values |
 | <img width="32" height="32"  alt="supreme_hoe"  src="image/item/supreme_hoe.png" /> | Emperor Hoe | Crafted from `Fortune Crystal + Fortune Metal + Blaze Rod + Breeze Rod`. Efficiency mining bonuses and additive damage enchantment effects are amplified to 10 times their normal values |
@@ -107,7 +103,7 @@
 | <img width="32" height="32"  alt="supreme_leggings"  src="image/item/supreme_leggings.png" /> | Emperor Leggings | Crafted from `Fortune Metal`. Provides 6 armor points and additional damage reduction that scales with its total enchantment levels; see the table below |
 | <img width="32" height="32"  alt="supreme_boots"  src="image/item/supreme_boots.png" /> | Emperor Boots | Crafted from `Fortune Metal`. Provides 2 armor points and additional damage reduction that scales with its total enchantment levels; see the table below |
 | <img width="32" height="32"  alt="supreme_mobile"  src="image/item/supreme_mobile.png" /> | Mirror Mobile | Crafted from `Fortune Crystal + Fortune Metal + Blaze Rod + Breeze Rod`. Press `M` by default to switch modes. Mode `1` scans a right-clicked utility block that has an interface and no block entity; mode `0` opens a portable simulation of the recorded block's interface |
-| — | Star Atlas | Crafted from `Fortune Crystal + Fortune Metal + Eye of Ender + Map`. Opens a biome prediction map of the current dimension at approximately Y=64, including ungenerated areas. Drag to pan, scroll to zoom, or center on the player; it does not map surface buildings |
+| <img width="32" height="32"  alt="star_atlas"  src="image/item/star_atlas.png" /> | Star Atlas | Crafted from `Fortune Crystal + Fortune Metal + Eye of Ender + Map`. Opens a biome prediction map of the current dimension at approximately Y=64, including ungenerated areas. Drag to pan, scroll to zoom, or center on the player; it does not map surface buildings |
 
 ### Additional Emperor Armor Reduction
 
@@ -125,8 +121,6 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 # 偉大な旅
 
 ## Supreme アイテム類
-
-> 名称・レシピ・仕様は `v26.3-alpha` 基準です。素材一覧は必要な種類の概要であり、正確な個数と配置は対応するクラフト台のレシピ本で確認してください。
 
 ### 素材と消耗品
 
@@ -160,7 +154,7 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 | Icon | アイテム名 | 説明 |
 |---|---|---|
 | <img width="32" height="32"  alt="supreme_sword"  src="image/item/supreme_sword.png" /> | 皇帝の剣 | `幸運の結晶 + 幸運の金属 + ブレイズロッド` でクラフトします。ダメージ系エンチャントの加算効果は通常の 10 倍となり、元の対象条件は維持されます |
-| — | 皇帝の弓 | `幸運の金属 + 幸運の結晶 + 糸` でクラフトします。引き絞り速度と矢の初速は通常の弓の 2 倍です。最短の有効な引き絞りは 2 tick、未エンチャント時の最弱射撃は約 100 ダメージで、矢の消費と弓のエンチャントはバニラに従います |
+| <img width="32" height="32"  alt="emperor_bow"  src="image/item/emperor_bow.png" /> | 皇帝の弓 | `幸運の金属 + 幸運の結晶 + 糸` でクラフトします。引き絞り速度と矢の初速は通常の弓の 2 倍です。最短の有効な引き絞りは 2 tick、未エンチャント時の最弱射撃は約 100 ダメージで、矢の消費と弓のエンチャントはバニラに従います |
 | <img width="32" height="32"  alt="supreme_axe"  src="image/item/supreme_axe.png" /> | 皇帝の斧ツルハシ | `幸運の結晶 + 幸運の金属 + ブレイズロッド + ブリーズロッド` でクラフトします。旧 Supreme の斧とツルハシを統合し、両方の採掘機能を備えます。効率強化の採掘効率加算とダメージ系エンチャントの加算効果は通常の 10 倍です |
 | <img width="32" height="32"  alt="supreme_shovel"  src="image/item/supreme_shovel.png" /> | 皇帝のシャベル | `幸運の結晶 + ブレイズロッド + ブリーズロッド` でクラフトします。効率強化の採掘効率加算とダメージ系エンチャントの加算効果は通常の 10 倍です |
 | <img width="32" height="32"  alt="supreme_hoe"  src="image/item/supreme_hoe.png" /> | 皇帝のクワ | `幸運の結晶 + 幸運の金属 + ブレイズロッド + ブリーズロッド` でクラフトします。効率強化の採掘効率加算とダメージ系エンチャントの加算効果は通常の 10 倍です |
@@ -169,7 +163,7 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 | <img width="32" height="32"  alt="supreme_leggings"  src="image/item/supreme_leggings.png" /> | 皇帝の脚甲 | `幸運の金属` でクラフトします。防御力は 6 で、エンチャント合計レベルに応じた追加軽減を持ちます。下表を参照してください |
 | <img width="32" height="32"  alt="supreme_boots"  src="image/item/supreme_boots.png" /> | 皇帝の長靴 | `幸運の金属` でクラフトします。防御力は 2 で、エンチャント合計レベルに応じた追加軽減を持ちます。下表を参照してください |
 | <img width="32" height="32"  alt="supreme_mobile"  src="image/item/supreme_mobile.png" /> | 鏡のモバイル | `幸運の結晶 + 幸運の金属 + ブレイズロッド + ブリーズロッド` でクラフトします。既定の `M` キーで切り替えます。モード `1` で、画面を持ちブロックエンティティを持たない機能ブロックを右クリックして記録し、モード `0` で携帯型の再現画面を開きます |
-| — | 星図 | `幸運の結晶 + 幸運の金属 + エンダーアイ + 地図` でクラフトします。現在のディメンションの約 Y=64 におけるバイオーム予測図を開き、未生成地域も確認できます。ドラッグで移動、ホイールで拡大縮小、ボタンで現在地に戻れます。地表の建物を表示する地図ではありません |
+| <img width="32" height="32"  alt="star_atlas"  src="image/item/star_atlas.png" /> | 星図 | `幸運の結晶 + 幸運の金属 + エンダーアイ + 地図` でクラフトします。現在のディメンションの約 Y=64 におけるバイオーム予測図を開き、未生成地域も確認できます。ドラッグで移動、ホイールで拡大縮小、ボタンで現在地に戻れます。地表の建物を表示する地図ではありません |
 
 ### 皇帝の防具の追加軽減
 
@@ -187,8 +181,6 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 # Magnoruta
 
 ## Objetos Supremos
-
-> Los nombres, recetas y mecánicas corresponden a `v26.3-alpha`. Las listas resumen los tipos de ingredientes; consulta el libro de recetas de la estación correspondiente para cantidades y posiciones exactas.
 
 ### Materiales y consumibles
 
@@ -222,7 +214,7 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 | Icon | Objeto | Descripción |
 |---|---|---|
 | <img width="32" height="32"  alt="supreme_sword"  src="image/item/supreme_sword.png" /> | Espada del Emperador | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Vara de Blaze`. Los efectos aditivos de daño de los encantamientos se multiplican por 10 y mantienen sus condiciones originales de objetivo |
-| — | Arco del Emperador | Se fabrica con `Metal de la Fortuna + Cristal de la Fortuna + Hilo`. Duplica la velocidad de tensado y la velocidad inicial de la flecha. El tensado mínimo válido es de 2 ticks y el disparo más débil sin encantamientos causa unos 100 de daño; la munición y los encantamientos siguen las reglas vanilla |
+| <img width="32" height="32"  alt="emperor_bow"  src="image/item/emperor_bow.png" /> | Arco del Emperador | Se fabrica con `Metal de la Fortuna + Cristal de la Fortuna + Hilo`. Duplica la velocidad de tensado y la velocidad inicial de la flecha. El tensado mínimo válido es de 2 ticks y el disparo más débil sin encantamientos causa unos 100 de daño; la munición y los encantamientos siguen las reglas vanilla |
 | <img width="32" height="32"  alt="supreme_axe"  src="image/item/supreme_axe.png" /> | Hacha-pico del Emperador | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Vara de Blaze + Vara de Brisa`. Sustituye al hacha y pico supremos anteriores y combina ambas funciones. Las bonificaciones de Eficiencia y los efectos aditivos de daño de los encantamientos se multiplican por 10 |
 | <img width="32" height="32"  alt="supreme_shovel"  src="image/item/supreme_shovel.png" /> | Pala del Emperador | Se fabrica con `Cristal de la Fortuna + Vara de Blaze + Vara de Brisa`. Las bonificaciones de Eficiencia y los efectos aditivos de daño de los encantamientos se multiplican por 10 |
 | <img width="32" height="32"  alt="supreme_hoe"  src="image/item/supreme_hoe.png" /> | Azada del Emperador | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Vara de Blaze + Vara de Brisa`. Las bonificaciones de Eficiencia y los efectos aditivos de daño de los encantamientos se multiplican por 10 |
@@ -231,7 +223,7 @@ For this additional layer, an unenchanted full set leaves `0.9⁴ = 65.61%` dama
 | <img width="32" height="32"  alt="supreme_leggings"  src="image/item/supreme_leggings.png" /> | Grebas del Emperador | Se fabrica con `Metal de la Fortuna`. Aporta 6 puntos de armadura y reducción adicional según sus niveles de encantamiento; véase la tabla inferior |
 | <img width="32" height="32"  alt="supreme_boots"  src="image/item/supreme_boots.png" /> | Botas del Emperador | Se fabrica con `Metal de la Fortuna`. Aporta 2 puntos de armadura y reducción adicional según sus niveles de encantamiento; véase la tabla inferior |
 | <img width="32" height="32"  alt="supreme_mobile"  src="image/item/supreme_mobile.png" /> | Móvil Espejo | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Vara de Blaze + Vara de Brisa`. `M` cambia el modo por defecto. El modo `1` escanea con clic derecho un bloque funcional con interfaz y sin entidad de bloque; el modo `0` abre una simulación portátil de su interfaz |
-| — | Atlas estelar | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Ojo de Ender + Mapa`. Muestra una predicción de biomas de la dimensión actual a aproximadamente Y=64, incluidas áreas sin generar. Permite arrastrar, hacer zoom con la rueda y centrar en el jugador; no muestra edificios de la superficie |
+| <img width="32" height="32"  alt="star_atlas"  src="image/item/star_atlas.png" /> | Atlas estelar | Se fabrica con `Cristal de la Fortuna + Metal de la Fortuna + Ojo de Ender + Mapa`. Muestra una predicción de biomas de la dimensión actual a aproximadamente Y=64, incluidas áreas sin generar. Permite arrastrar, hacer zoom con la rueda y centrar en el jugador; no muestra edificios de la superficie |
 
 ### Reducción adicional de la armadura del Emperador
 
