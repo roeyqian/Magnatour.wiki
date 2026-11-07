@@ -17,17 +17,17 @@
 | <img width="32" height="32"  alt="universe_planks"  src="image/item/universe_planks.png" /> | 寰宇木板 | 寰宇木系的基础建材，可由多种寰宇木方块拆解合成 |
 | <img width="32" height="32"  alt="universe_leaves"  src="image/item/universe_leaves.png" /> | 寰宇树叶 | 寰宇资源农场的核心来源，破坏时有概率掉 `寰宇树苗`，并且寰宇的六大碎片各自都有一定的独立掉落概率 |
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | 寰宇树苗 | 由 5 个 `寰宇核心`、3 根 `寰宇杖` 与 1 个 `寰宇方块` 合成，可种植并长成寰宇树；树叶是六色碎片的可再生来源 |
-| — | 寰宇楼梯 | 由 6 个 `寰宇木板`合成 4 个 |
-| — | 寰宇台阶 | 由 3 个 `寰宇木板`合成 6 个 |
-| — | 寰宇栅栏 | 由 4 个 `寰宇木板`与 2 根木棍合成 3 个 |
-| — | 寰宇栅栏门 | 由 2 个 `寰宇木板`与 4 根木棍合成 1 个 |
-| — | 寰宇门 | 由 6 个 `寰宇木板`合成 3 个 |
-| — | 寰宇活板门 | 由 6 个 `寰宇木板`合成 2 个 |
-| — | 寰宇压力板 | 由 2 个 `寰宇木板`合成 1 个 |
-| — | 寰宇按钮 | 由 1 个 `寰宇木板`合成 1 个 |
-| — | 寰宇告示牌 | 由 6 个 `寰宇木板`与 1 根 `寰宇杖`合成 3 个 |
-| — | 寰宇悬挂式告示牌 | 由 6 个 `去皮寰宇原木 / 去皮寰宇木`与 2 根 `寰宇杖`合成 6 个 |
-| — | 寰宇木展示架 | 由 6 个 `去皮寰宇原木 / 去皮寰宇木`合成 6 个 |
+| <img width="32" height="32"  alt="universe_stairs"  src="image/item/universe_stairs.png" /> | 寰宇楼梯 | 由 6 个 `寰宇木板`合成 4 个 |
+| <img width="32" height="32"  alt="universe_slab"  src="image/item/universe_slab.png" /> | 寰宇台阶 | 由 3 个 `寰宇木板`合成 6 个 |
+| <img width="32" height="32"  alt="universe_fence"  src="image/item/universe_fence.png" /> | 寰宇栅栏 | 由 4 个 `寰宇木板`与 2 根木棍合成 3 个 |
+| <img width="32" height="32"  alt="universe_fence_gate"  src="image/item/universe_fence_gate.png" /> | 寰宇栅栏门 | 由 2 个 `寰宇木板`与 4 根木棍合成 1 个 |
+| <img width="32" height="32"  alt="universe_door"  src="image/item/universe_door.png" /> | 寰宇门 | 由 6 个 `寰宇木板`合成 3 个 |
+| <img width="32" height="32"  alt="universe_trapdoor"  src="image/item/universe_trapdoor.png" /> | 寰宇活板门 | 由 6 个 `寰宇木板`合成 2 个 |
+| <img width="32" height="32"  alt="universe_pressure_plate"  src="image/item/universe_pressure_plate.png" /> | 寰宇压力板 | 由 2 个 `寰宇木板`合成 1 个 |
+| <img width="32" height="32"  alt="universe_button"  src="image/item/universe_button.png" /> | 寰宇按钮 | 由 1 个 `寰宇木板`合成 1 个 |
+| <img width="32" height="32"  alt="universe_sign"  src="image/item/universe_sign.png" /> | 寰宇告示牌 | 由 6 个 `寰宇木板`与 1 根 `寰宇杖`合成 3 个 |
+| <img width="32" height="32"  alt="universe_hanging_sign"  src="image/item/universe_hanging_sign.png" /> | 寰宇悬挂式告示牌 | 由 6 个 `去皮寰宇原木 / 去皮寰宇木`与 2 根 `寰宇杖`合成 6 个 |
+| <img width="32" height="32"  alt="universe_shelf"  src="image/item/universe_shelf.png" /> | 寰宇木展示架 | 由 6 个 `去皮寰宇原木 / 去皮寰宇木`合成 6 个 |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | 原始究极方块 | 由 1 个 `重生方块` 与 1 个 `死亡方块` 无序合成；用于合成 `寰宇核心`，也可拆成 9 个 `原始究极碎片` |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | 寰宇方块 | 由 `5×5` 网格填满的 25 个 `寰宇核心` 压缩而成，无序拆解可返还 25 个核心。空手右键切换 15 级虚拟照明，区块照明分批更新，并作为寰宇元界传送门框架及高级配方材料 |
 
@@ -94,17 +94,17 @@ ABABA
 | <img width="32" height="32"  alt="universe_planks"  src="image/item/universe_planks.png" /> | Universe Planks | The base building material of the Universe wood set, craftable by breaking down several Universe wood blocks |
 | <img width="32" height="32"  alt="universe_leaves"  src="image/item/universe_leaves.png" /> | Universe Leaves | The core source of Universe resource farming. Breaking them has a chance to drop a `Universe Sapling`, and each of the six Universe fragments also has its own independent drop chance |
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | Universe Sapling | Crafted from 5 `Universe Core`, 3 `Universe Stick` and one `Universe Block`. Grows into a Universe Tree whose leaves provide renewable six-color fragments |
-| — | Universe Stairs | 6 `Universe Planks` craft 4 |
-| — | Universe Slab | 3 `Universe Planks` craft 6 |
-| — | Universe Fence | 4 `Universe Planks` and 2 Sticks craft 3 |
-| — | Universe Fence Gate | 2 `Universe Planks` and 4 Sticks craft 1 |
-| — | Universe Door | 6 `Universe Planks` craft 3 |
-| — | Universe Trapdoor | 6 `Universe Planks` craft 2 |
-| — | Universe Pressure Plate | 2 `Universe Planks` craft 1 |
-| — | Universe Button | 1 `Universe Planks` craft 1 |
-| — | Universe Sign | 6 `Universe Planks` and 1 `Universe Stick` craft 3 |
-| — | Universe Hanging Sign | 6 `Stripped Universe Log / Stripped Universe Wood` and 2 `Universe Stick` craft 6 |
-| — | Universe Shelf | 6 `Stripped Universe Log / Stripped Universe Wood` craft 6 |
+| <img width="32" height="32"  alt="universe_stairs"  src="image/item/universe_stairs.png" /> | Universe Stairs | 6 `Universe Planks` craft 4 |
+| <img width="32" height="32"  alt="universe_slab"  src="image/item/universe_slab.png" /> | Universe Slab | 3 `Universe Planks` craft 6 |
+| <img width="32" height="32"  alt="universe_fence"  src="image/item/universe_fence.png" /> | Universe Fence | 4 `Universe Planks` and 2 Sticks craft 3 |
+| <img width="32" height="32"  alt="universe_fence_gate"  src="image/item/universe_fence_gate.png" /> | Universe Fence Gate | 2 `Universe Planks` and 4 Sticks craft 1 |
+| <img width="32" height="32"  alt="universe_door"  src="image/item/universe_door.png" /> | Universe Door | 6 `Universe Planks` craft 3 |
+| <img width="32" height="32"  alt="universe_trapdoor"  src="image/item/universe_trapdoor.png" /> | Universe Trapdoor | 6 `Universe Planks` craft 2 |
+| <img width="32" height="32"  alt="universe_pressure_plate"  src="image/item/universe_pressure_plate.png" /> | Universe Pressure Plate | 2 `Universe Planks` craft 1 |
+| <img width="32" height="32"  alt="universe_button"  src="image/item/universe_button.png" /> | Universe Button | 1 `Universe Planks` craft 1 |
+| <img width="32" height="32"  alt="universe_sign"  src="image/item/universe_sign.png" /> | Universe Sign | 6 `Universe Planks` and 1 `Universe Stick` craft 3 |
+| <img width="32" height="32"  alt="universe_hanging_sign"  src="image/item/universe_hanging_sign.png" /> | Universe Hanging Sign | 6 `Stripped Universe Log / Stripped Universe Wood` and 2 `Universe Stick` craft 6 |
+| <img width="32" height="32"  alt="universe_shelf"  src="image/item/universe_shelf.png" /> | Universe Shelf | 6 `Stripped Universe Log / Stripped Universe Wood` craft 6 |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | Prime Ultimate Block | Shapelessly crafted from one `Rebirth Block` and one `Death Block`. Used for `Universe Core` and dismantles into 9 `Prime Ultimate Fragment` |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | Universe Block | Compressed from 25 `Universe Core` filling a `5×5` grid; shapeless dismantling returns 25 cores. Empty-hand right-click toggles level-15 virtual lighting with queued chunk updates. Also a Universe Meta portal frame and advanced crafting material |
 
@@ -171,17 +171,17 @@ ABABA
 | <img width="32" height="32"  alt="universe_planks"  src="image/item/universe_planks.png" /> | 寰宇の板材 | 寰宇の木系の基礎建材で、複数の 寰宇の木ブロックを分解してクラフトできます |
 | <img width="32" height="32"  alt="universe_leaves"  src="image/item/universe_leaves.png" /> | 寰宇の葉 | Universe 資源農場の中核となる供給源で、破壊時に `寰宇の苗木` を落とす可能性があり、さらに Universe の六大欠片それぞれにも独立したドロップ確率があります |
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | 寰宇の苗木 | `寰宇の核` 5 個、`寰宇の杖` 3 本、`寰宇のブロック` 1 個で作ります。寰宇の木に成長し、その葉から六色の欠片を再生可能な形で得られます |
-| — | 寰宇の階段 | `寰宇の板材` 6 個から 4 個をクラフトします |
-| — | 寰宇のハーフブロック | `寰宇の板材` 3 個から 6 個をクラフトします |
-| — | 寰宇のフェンス | `寰宇の板材` 4 個と棒 2 本から 3 個をクラフトします |
-| — | 寰宇のフェンスゲート | `寰宇の板材` 2 個と棒 4 本から 1 個をクラフトします |
-| — | 寰宇のドア | `寰宇の板材` 6 個から 3 個をクラフトします |
-| — | 寰宇のトラップドア | `寰宇の板材` 6 個から 2 個をクラフトします |
-| — | 寰宇の感圧板 | `寰宇の板材` 2 個から 1 個をクラフトします |
-| — | 寰宇のボタン | `寰宇の板材` 1 個から 1 個をクラフトします |
-| — | 寰宇の看板 | `寰宇の板材` 6 個と `寰宇の杖` 1 本から 3 個をクラフトします |
-| — | 寰宇の吊り看板 | `樹皮を剥いだ寰宇の原木 / 樹皮を剥いだ寰宇の木` 6 個と `寰宇の杖` 2 本から 6 個をクラフトします |
-| — | 寰宇の棚 | `樹皮を剥いだ寰宇の原木 / 樹皮を剥いだ寰宇の木` 6 個から 6 個をクラフトします |
+| <img width="32" height="32"  alt="universe_stairs"  src="image/item/universe_stairs.png" /> | 寰宇の階段 | `寰宇の板材` 6 個から 4 個をクラフトします |
+| <img width="32" height="32"  alt="universe_slab"  src="image/item/universe_slab.png" /> | 寰宇のハーフブロック | `寰宇の板材` 3 個から 6 個をクラフトします |
+| <img width="32" height="32"  alt="universe_fence"  src="image/item/universe_fence.png" /> | 寰宇のフェンス | `寰宇の板材` 4 個と棒 2 本から 3 個をクラフトします |
+| <img width="32" height="32"  alt="universe_fence_gate"  src="image/item/universe_fence_gate.png" /> | 寰宇のフェンスゲート | `寰宇の板材` 2 個と棒 4 本から 1 個をクラフトします |
+| <img width="32" height="32"  alt="universe_door"  src="image/item/universe_door.png" /> | 寰宇のドア | `寰宇の板材` 6 個から 3 個をクラフトします |
+| <img width="32" height="32"  alt="universe_trapdoor"  src="image/item/universe_trapdoor.png" /> | 寰宇のトラップドア | `寰宇の板材` 6 個から 2 個をクラフトします |
+| <img width="32" height="32"  alt="universe_pressure_plate"  src="image/item/universe_pressure_plate.png" /> | 寰宇の感圧板 | `寰宇の板材` 2 個から 1 個をクラフトします |
+| <img width="32" height="32"  alt="universe_button"  src="image/item/universe_button.png" /> | 寰宇のボタン | `寰宇の板材` 1 個から 1 個をクラフトします |
+| <img width="32" height="32"  alt="universe_sign"  src="image/item/universe_sign.png" /> | 寰宇の看板 | `寰宇の板材` 6 個と `寰宇の杖` 1 本から 3 個をクラフトします |
+| <img width="32" height="32"  alt="universe_hanging_sign"  src="image/item/universe_hanging_sign.png" /> | 寰宇の吊り看板 | `樹皮を剥いだ寰宇の原木 / 樹皮を剥いだ寰宇の木` 6 個と `寰宇の杖` 2 本から 6 個をクラフトします |
+| <img width="32" height="32"  alt="universe_shelf"  src="image/item/universe_shelf.png" /> | 寰宇の棚 | `樹皮を剥いだ寰宇の原木 / 樹皮を剥いだ寰宇の木` 6 個から 6 個をクラフトします |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | 原初究極ブロック | `再生のブロック` と `死のブロック` 各 1 個の不定形クラフトで作ります。`寰宇の核` の素材であり、`原初究極の欠片` 9 個にも分解できます |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | 寰宇のブロック | `5×5` 全面の `寰宇の核` 25 個を圧縮し、不定形分解で 25 個に戻せます。素手の右クリックで明るさ 15 の仮想照明を切り替え、照明は区切って更新されます。寰宇メタポータルの枠や上位レシピにも使います |
 
@@ -248,17 +248,17 @@ ABABA
 | <img width="32" height="32"  alt="universe_planks"  src="image/item/universe_planks.png" /> | Tablones del Universo | El material base de la familia de madera universal, fabricable al descomponer varios bloques de madera universal |
 | <img width="32" height="32"  alt="universe_leaves"  src="image/item/universe_leaves.png" /> | Hojas del Universo | La fuente principal de las granjas de recursos universales. Al romperlas, pueden soltar un `Brote del Universo`, y además cada uno de los seis fragmentos universales tiene su propia probabilidad de caída independiente |
 | <img width="32" height="32"  alt="universe_sapling"  src="image/item/universe_sapling.png" /> | Brote del Universo | Se fabrica con 5 `Núcleo del Universo`, 3 `Bastón del Universo` y un `Bloque del Universo`. Crece como árbol universal cuyas hojas ofrecen una fuente renovable de los seis fragmentos |
-| — | del Universo Escaleras | 6 `Tablones del Universo` producen 4 |
-| — | del Universo Losa | 3 `Tablones del Universo` producen 6 |
-| — | del Universo Valla | 4 `Tablones del Universo` y 2 palos producen 3 |
-| — | del Universo Puerta de valla | 2 `Tablones del Universo` y 4 palos producen 1 |
-| — | del Universo Puerta | 6 `Tablones del Universo` producen 3 |
-| — | del Universo Trampilla | 6 `Tablones del Universo` producen 2 |
-| — | del Universo Placa de presión | 2 `Tablones del Universo` producen 1 |
-| — | del Universo Botón | 1 `Tablones del Universo` producen 1 |
-| — | Cartel del Universo | 6 `Tablones del Universo` y 1 `Bastón del Universo` producen 3 |
-| — | Cartel colgante del Universo | 6 `Tronco del Universo sin corteza / Madera del Universo sin corteza` y 2 `Bastón del Universo` producen 6 |
-| — | Estante del Universo | 6 `Tronco del Universo sin corteza / Madera del Universo sin corteza` producen 6 |
+| <img width="32" height="32"  alt="universe_stairs"  src="image/item/universe_stairs.png" /> | del Universo Escaleras | 6 `Tablones del Universo` producen 4 |
+| <img width="32" height="32"  alt="universe_slab"  src="image/item/universe_slab.png" /> | del Universo Losa | 3 `Tablones del Universo` producen 6 |
+| <img width="32" height="32"  alt="universe_fence"  src="image/item/universe_fence.png" /> | del Universo Valla | 4 `Tablones del Universo` y 2 palos producen 3 |
+| <img width="32" height="32"  alt="universe_fence_gate"  src="image/item/universe_fence_gate.png" /> | del Universo Puerta de valla | 2 `Tablones del Universo` y 4 palos producen 1 |
+| <img width="32" height="32"  alt="universe_door"  src="image/item/universe_door.png" /> | del Universo Puerta | 6 `Tablones del Universo` producen 3 |
+| <img width="32" height="32"  alt="universe_trapdoor"  src="image/item/universe_trapdoor.png" /> | del Universo Trampilla | 6 `Tablones del Universo` producen 2 |
+| <img width="32" height="32"  alt="universe_pressure_plate"  src="image/item/universe_pressure_plate.png" /> | del Universo Placa de presión | 2 `Tablones del Universo` producen 1 |
+| <img width="32" height="32"  alt="universe_button"  src="image/item/universe_button.png" /> | del Universo Botón | 1 `Tablones del Universo` producen 1 |
+| <img width="32" height="32"  alt="universe_sign"  src="image/item/universe_sign.png" /> | Cartel del Universo | 6 `Tablones del Universo` y 1 `Bastón del Universo` producen 3 |
+| <img width="32" height="32"  alt="universe_hanging_sign"  src="image/item/universe_hanging_sign.png" /> | Cartel colgante del Universo | 6 `Tronco del Universo sin corteza / Madera del Universo sin corteza` y 2 `Bastón del Universo` producen 6 |
+| <img width="32" height="32"  alt="universe_shelf"  src="image/item/universe_shelf.png" /> | Estante del Universo | 6 `Tronco del Universo sin corteza / Madera del Universo sin corteza` producen 6 |
 | <img width="32" height="32"  alt="universe_primary_block"  src="image/item/universe_primary_block.png" /> | Bloque Último Primordial | Fabricación sin forma con un `Bloque del Renacer` y un `Bloque de la Muerte`. Sirve para `Núcleo del Universo` y se desmonta en 9 `Fragmento Último Primordial` |
 | <img width="32" height="32"  alt="universe_block"  src="image/item/universe_block.png" /> | Bloque del Universo | Comprime 25 `Núcleo del Universo` en `5×5`; el desmontaje sin forma devuelve 25 núcleos. Clic derecho con la mano vacía alterna iluminación virtual de nivel 15 con actualizaciones por lotes. También forma marcos del portal Meta y recetas avanzadas |
 

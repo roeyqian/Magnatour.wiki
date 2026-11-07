@@ -18,10 +18,10 @@
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | 寰宇核心 | 由 13 个 `原始究极方块` 与 12 个基岩交错填满 `5×5` 网格合成，是寰宇成品的核心材料；使用时恢复 2 点生命，不消耗自身 |
 | <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | 寰宇盛宴 | 由 3 个 `寰宇核心` 横排合成；不可堆叠，进食或喂食时均不消耗。提供极高饥饿值与饱和度恢复，并治疗食用者；支持喂食多种动物，繁殖等行为仍遵循生物自身条件 |
 | <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | 寰宇守卫刷怪蛋 | 由 4 个 `寰宇核心` 摆成空心菱形合成，以普通刷怪蛋方式召唤寰宇守卫；召唤后需右键认主 |
-| — | 寰宇药水 | 由 `奇异药水 + 寰宇核心` 合成的饮用药水，给予下表所列的 13 种无限时长效果 |
-| — | 寰宇喷溅药水 | 由 `奇异喷溅药水 + 寰宇核心` 合成，以喷溅方式施加同组寰宇药水效果 |
-| — | 寰宇滞留药水 | 由 `奇异滞留药水 + 寰宇核心` 合成，留下施加同组寰宇药水效果的区域效果云 |
-| — | 寰宇湮灭者刷怪蛋 | 召唤用于重置其他维度的寰宇湮灭者；`v26.3-alpha` 没有对应合成配方，可从创造物品栏取得，操作规则见本页下文 |
+| <img width="32" height="32"  alt="universe_potion"  src="image/item/universe_potion.png" /> | 寰宇药水 | 由 `奇异药水 + 寰宇核心` 合成的饮用药水，给予下表所列的 13 种无限时长效果 |
+| <img width="32" height="32"  alt="universe_splash_potion"  src="image/item/universe_splash_potion.png" /> | 寰宇喷溅药水 | 由 `奇异喷溅药水 + 寰宇核心` 合成，以喷溅方式施加同组寰宇药水效果 |
+| <img width="32" height="32"  alt="universe_lingering_potion"  src="image/item/universe_lingering_potion.png" /> | 寰宇滞留药水 | 由 `奇异滞留药水 + 寰宇核心` 合成，留下施加同组寰宇药水效果的区域效果云 |
+| <img width="32" height="32"  alt="universe_annihilator_spawn_egg"  src="image/item/universe_annihilator_spawn_egg.png" /> | 寰宇湮灭者刷怪蛋 | 召唤用于重置其他维度的寰宇湮灭者；`v26.3-alpha` 没有对应合成配方，可从创造物品栏取得，操作规则见本页下文 |
 
 ### 武器与装备
 
@@ -111,10 +111,10 @@
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | Universe Core | Crafted by alternating 13 `Prime Ultimate Block` and 12 Bedrock across a `5×5` grid. A core material for Universe equipment; using it heals 2 health points without consuming it |
 | <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Universe Banquet | Crafted from a horizontal row of 3 `Universe Core`. Unstackable and reusable when eaten or fed to mobs. Restores immense hunger and saturation and heals the consumer; feeding and breeding still follow each mob's own conditions |
 | <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Universe Guardian Spawn Egg | Crafted from 4 `Universe Core` in a hollow diamond. Spawns a Universe Guardian like a normal spawn egg; right-click the guardian afterward to claim ownership |
-| — | Universe Potion | A drinkable potion crafted from `Strange Potion + Universe Core`, granting the 13 infinite-duration effects listed below |
-| — | Universe Splash Potion | Crafted from `Strange Splash Potion + Universe Core`; applies the same Universe potion effects by splash |
-| — | Universe Lingering Potion | Crafted from `Strange Lingering Potion + Universe Core`; leaves an area-effect cloud applying the same Universe potion effects |
-| — | Universe Annihilator Spawn Egg | Spawns a Universe Annihilator for resetting other dimensions. `v26.3-alpha` has no crafting recipe for this egg; obtain it from the creative inventory. Its controls are explained below |
+| <img width="32" height="32"  alt="universe_potion"  src="image/item/universe_potion.png" /> | Universe Potion | A drinkable potion crafted from `Strange Potion + Universe Core`, granting the 13 infinite-duration effects listed below |
+| <img width="32" height="32"  alt="universe_splash_potion"  src="image/item/universe_splash_potion.png" /> | Universe Splash Potion | Crafted from `Strange Splash Potion + Universe Core`; applies the same Universe potion effects by splash |
+| <img width="32" height="32"  alt="universe_lingering_potion"  src="image/item/universe_lingering_potion.png" /> | Universe Lingering Potion | Crafted from `Strange Lingering Potion + Universe Core`; leaves an area-effect cloud applying the same Universe potion effects |
+| <img width="32" height="32"  alt="universe_annihilator_spawn_egg"  src="image/item/universe_annihilator_spawn_egg.png" /> | Universe Annihilator Spawn Egg | Spawns a Universe Annihilator for resetting other dimensions. `v26.3-alpha` has no crafting recipe for this egg; obtain it from the creative inventory. Its controls are explained below |
 
 ### Weapons and Equipment
 
@@ -204,10 +204,10 @@ With imaging enabled, the target copy is at `<game directory>/magnatour/<UUID>/d
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | 寰宇の核 | `5×5` の全面に `原初究極ブロック` 13 個と岩盤 12 個を交互に並べて作る中核素材です。使用すると自身を消費せず体力を 2 ポイント回復します |
 | <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | 寰宇の饗宴 | `寰宇の核` 3 個を横一列に並べて作ります。スタック不可で、食べても動物に与えても消費されません。膨大な満腹度・隠し満腹度と体力を回復します。給餌・繁殖には各生物の条件が適用されます |
 | <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | 寰宇の守護者のスポーンエッグ | `寰宇の核` 4 個を中空の菱形に並べて作ります。通常のスポーンエッグとして守護者を召喚し、その後右クリックで所有者を登録します |
-| — | 寰宇のポーション | `奇異なるポーション + 寰宇の核` で作る飲用ポーションです。下表の 13 種類の無期限効果を与えます |
-| — | 寰宇のスプラッシュポーション | `奇異なるスプラッシュポーション + 寰宇の核` で作り、同じ効果をスプラッシュで与えます |
-| — | 寰宇の残留ポーション | `奇異なる残留ポーション + 寰宇の核` で作り、同じ効果を与える範囲効果雲を残します |
-| — | Universe Annihilator Spawn Egg | ほかのディメンションを初期化する湮滅者を召喚します。`v26.3-alpha` にはこの卵のクラフトレシピがなく、クリエイティブ欄から取得できます。操作は下記を参照してください |
+| <img width="32" height="32"  alt="universe_potion"  src="image/item/universe_potion.png" /> | 寰宇のポーション | `奇異なるポーション + 寰宇の核` で作る飲用ポーションです。下表の 13 種類の無期限効果を与えます |
+| <img width="32" height="32"  alt="universe_splash_potion"  src="image/item/universe_splash_potion.png" /> | 寰宇のスプラッシュポーション | `奇異なるスプラッシュポーション + 寰宇の核` で作り、同じ効果をスプラッシュで与えます |
+| <img width="32" height="32"  alt="universe_lingering_potion"  src="image/item/universe_lingering_potion.png" /> | 寰宇の残留ポーション | `奇異なる残留ポーション + 寰宇の核` で作り、同じ効果を与える範囲効果雲を残します |
+| <img width="32" height="32"  alt="universe_annihilator_spawn_egg"  src="image/item/universe_annihilator_spawn_egg.png" /> | Universe Annihilator Spawn Egg | ほかのディメンションを初期化する湮滅者を召喚します。`v26.3-alpha` にはこの卵のクラフトレシピがなく、クリエイティブ欄から取得できます。操作は下記を参照してください |
 
 ### 武器と装備
 
@@ -297,10 +297,10 @@ With imaging enabled, the target copy is at `<game directory>/magnatour/<UUID>/d
 | <img width="32" height="32"  alt="universe_star"  src="image/item/universe_star.png" /> | Núcleo del Universo | Se fabrica alternando 13 `Bloque Último Primordial` y 12 bloques de bedrock en una cuadrícula `5×5`. Es un material central del equipo universal; al usarlo cura 2 puntos de salud sin consumirse |
 | <img width="32" height="32"  alt="universe_banquet"  src="image/item/universe_banquet.png" /> | Banquete del Universo | Se fabrica con una fila horizontal de 3 `Núcleo del Universo`. No se apila ni se consume al comerlo o darlo a criaturas. Restaura enormes cantidades de hambre, saturación y salud; la alimentación y reproducción siguen las condiciones de cada criatura |
 | <img width="32" height="32"  alt="universe_guardian_spawn_egg"  src="image/item/universe_guardian_spawn_egg.png" /> | Huevo generador del Guardián del Universo | Se fabrica con 4 `Núcleo del Universo` en rombo hueco. Genera un Guardián del Universo como un huevo normal; después haz clic derecho en él para vincularlo |
-| — | Poción del Universo | Poción bebible fabricada con `Poción Extraña + Núcleo del Universo`; otorga los 13 efectos de duración infinita de la tabla inferior |
-| — | Poción arrojadiza del Universo | Se fabrica con `Poción arrojadiza extraña + Núcleo del Universo` y aplica los mismos efectos mediante salpicadura |
-| — | Poción persistente del Universo | Se fabrica con `Poción persistente extraña + Núcleo del Universo` y deja una nube que aplica los mismos efectos |
-| — | Universe Annihilator Spawn Egg | Genera un aniquilador para reiniciar otras dimensiones. `v26.3-alpha` no tiene receta para este huevo; se obtiene del inventario creativo. El funcionamiento se explica abajo |
+| <img width="32" height="32"  alt="universe_potion"  src="image/item/universe_potion.png" /> | Poción del Universo | Poción bebible fabricada con `Poción Extraña + Núcleo del Universo`; otorga los 13 efectos de duración infinita de la tabla inferior |
+| <img width="32" height="32"  alt="universe_splash_potion"  src="image/item/universe_splash_potion.png" /> | Poción arrojadiza del Universo | Se fabrica con `Poción arrojadiza extraña + Núcleo del Universo` y aplica los mismos efectos mediante salpicadura |
+| <img width="32" height="32"  alt="universe_lingering_potion"  src="image/item/universe_lingering_potion.png" /> | Poción persistente del Universo | Se fabrica con `Poción persistente extraña + Núcleo del Universo` y deja una nube que aplica los mismos efectos |
+| <img width="32" height="32"  alt="universe_annihilator_spawn_egg"  src="image/item/universe_annihilator_spawn_egg.png" /> | Universe Annihilator Spawn Egg | Genera un aniquilador para reiniciar otras dimensiones. `v26.3-alpha` no tiene receta para este huevo; se obtiene del inventario creativo. El funcionamiento se explica abajo |
 
 ### Armas y equipo
 
