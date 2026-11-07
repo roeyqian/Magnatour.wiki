@@ -53,7 +53,7 @@
       <img width="220"  alt="the_unnameable_thing"  src="image/entity/the_unnameable_thing.png" />
     </td>
     <td valign="top">
-An abnormal existence that is difficult to classify, with no awareness and no movement at all. It will not actively move or chase targets, but any entity that tries to attack it directly may first suffer a backlash from the damage they themselves caused. Upon death, it reliably drops Strange Matter, with a chance to additionally drop Core Crimson.
+An abnormal existence that is difficult to classify, with no awareness and no movement at all. It will not actively move or chase targets, but any entity that tries to attack it directly may first suffer a backlash from the damage they themselves caused. Upon death, it reliably drops Strange Matter, with a chance to additionally drop Core Scarlet.
     </td>
   </tr>
 </table>
@@ -96,7 +96,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="the_unnameable_thing"  src="image/entity/the_unnameable_thing.png" />
     </td>
     <td valign="top">
-分類不能な異常存在であり、意識も動作も一切持ちません。自ら移動したり対象を追ったりはしませんが、これを直接攻撃しようとした存在は、まず自分自身が与えたダメージの反動を受ける可能性があります。倒すと確定で奇異なる物質をドロップし、さらに一定確率で核心の紅炎を追加で落とします。
+分類不能な異常存在であり、意識も動作も一切持ちません。自ら移動したり対象を追ったりはしませんが、これを直接攻撃しようとした存在は、まず自分自身が与えたダメージの反動を受ける可能性があります。倒すと確定で奇異なる物質をドロップし、さらに一定確率で核なる緋紅を追加で落とします。
     </td>
   </tr>
 </table>
@@ -139,7 +139,7 @@ Summoned using Netherite Blocks and the Supreme Pumpkin Head. Netherite Golem co
       <img width="220"  alt="the_unnameable_thing"  src="image/entity/the_unnameable_thing.png" />
     </td>
     <td valign="top">
-Una existencia anómala difícil de clasificar, sin conciencia y sin movimiento alguno. No se moverá ni perseguirá objetivos por iniciativa propia, pero cualquier entidad que intente atacarla directamente puede sufrir antes el retroceso del daño causado por sí misma. Al morir, deja siempre Materia Extraña, y además puede soltar Carmesí Nuclear con cierta probabilidad.
+Una existencia anómala difícil de clasificar, sin conciencia y sin movimiento alguno. No se moverá ni perseguirá objetivos por iniciativa propia, pero cualquier entidad que intente atacarla directamente puede sufrir antes el retroceso del daño causado por sí misma. Al morir, deja siempre Materia Extraña, y además puede soltar Escarlata Nuclear con cierta probabilidad.
     </td>
   </tr>
 </table>

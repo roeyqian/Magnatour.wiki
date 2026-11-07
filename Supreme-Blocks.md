@@ -56,7 +56,7 @@
 
 | Icon | Block | Description |
 |---|---|---|
-| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | Ever-Water Grass Block | A better grass block! A better Minecraft! Breaking it has a very small chance to drop `Earth Emerald Spirit` |
+| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | Ever-Water Grass Block | A better grass block! A better Minecraft! Breaking it has a very small chance to drop `Earthborn Verdance` |
 | <img width="32" height="32"  alt="golden_grass_block"  src="image/item/golden_grass_block.png" /> | Golden Grass Block | A golden grass block used purely for decoration |
 | <img width="32" height="32"  alt="ever_water_soil"  src="image/item/ever_water_soil.png" /> | Ever-Water Soil | The base soil layer left behind after Ever Water Grass degenerates |
 | <img width="32" height="32"  alt="ever_water_farmland"  src="image/item/ever_water_farmland.png" /> | Ever-Water Farmland | Never degrades from trampling, always stays fully hydrated, and crops planted on it mature almost instantly |
@@ -106,7 +106,7 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 
 | Icon | ブロック名 | 説明 |
 |---|---|---|
-| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | 常潤の草ブロック | より良い草ブロック！より良い Minecraft！破壊するとごく低確率で `大地の翠霊` をドロップします |
+| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | 常潤の草ブロック | より良い草ブロック！より良い Minecraft！破壊するとごく低確率で `大地生まれの翠緑` をドロップします |
 | <img width="32" height="32"  alt="golden_grass_block"  src="image/item/golden_grass_block.png" /> | 黄金の草ブロック | 純粋に装飾用として使われる金色の草ブロックです |
 | <img width="32" height="32"  alt="ever_water_soil"  src="image/item/ever_water_soil.png" /> | 常潤の土壌 | エバーウォーター草が劣化した後に残る基礎土壌です |
 | <img width="32" height="32"  alt="ever_water_farmland"  src="image/item/ever_water_farmland.png" /> | 常潤の耕地 | 踏まれても劣化せず、常に最大の湿度を保ち、その上に植えた作物はごく短時間で瞬時に成熟します |
@@ -156,7 +156,7 @@ To obtain your first Supreme Craftable, complete the first Ender Dragon fight, t
 
 | Icon | Bloque | Descripción |
 |---|---|---|
-| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | Bloque de césped siempre húmedo | Un bloque de hierba mejor. Un Minecraft mejor. Al romperlo, tiene una probabilidad muy baja de soltar `Espíritu Esmeralda de la Tierra` |
+| <img width="32" height="32"  alt="ever_water_grass_block"  src="image/item/ever_water_grass_block.png" /> | Bloque de césped siempre húmedo | Un bloque de hierba mejor. Un Minecraft mejor. Al romperlo, tiene una probabilidad muy baja de soltar `Verdor Telúrico` |
 | <img width="32" height="32"  alt="golden_grass_block"  src="image/item/golden_grass_block.png" /> | Bloque de césped dorado | Un bloque de hierba dorada usado puramente como decoración |
 | <img width="32" height="32"  alt="ever_water_soil"  src="image/item/ever_water_soil.png" /> | Tierra siempre húmeda | La capa de suelo base que queda después de que la Hierba Ever Water se degrade |
 | <img width="32" height="32"  alt="ever_water_farmland"  src="image/item/ever_water_farmland.png" /> | Tierra de cultivo siempre húmeda | Nunca se degrada por pisoteo, siempre mantiene la máxima humedad y los cultivos plantados sobre ella maduran casi al instante |

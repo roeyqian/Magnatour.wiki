@@ -40,7 +40,7 @@
       <img width="220"  alt="sculk_behemoth"  src="image/entity/sculk_behemoth.png" />
     </td>
     <td valign="top">
-A giant boss summoned with a structure containing 9 Ore Blocks, 4 Sculk Catalysts, and 2 Sculk blocks. It switches between charges, ranged sonic attacks, and ground slams. Below 50% of maximum health, it automatically restores 2% of maximum health per regeneration, with a 40-tick interval between regenerations, without requiring nearby sculk blocks. Fire is its weakness: fire damage, or damage received while burning or in lava, is multiplied by 5 before armor and other damage calculations. Upon death, it reliably drops Abyss Shadow.
+A giant boss summoned with a structure containing 9 Ore Blocks, 4 Sculk Catalysts, and 2 Sculk blocks. It switches between charges, ranged sonic attacks, and ground slams. Below 50% of maximum health, it automatically restores 2% of maximum health per regeneration, with a 40-tick interval between regenerations, without requiring nearby sculk blocks. Fire is its weakness: fire damage, or damage received while burning or in lava, is multiplied by 5 before armor and other damage calculations. Upon death, it reliably drops Abyssal Shadow.
     </td>
   </tr>
 </table>
@@ -53,7 +53,7 @@ A giant boss summoned with a structure containing 9 Ore Blocks, 4 Sculk Catalyst
       <img width="220"  alt="pale_lord"  src="image/entity/pale_lord.png" />
     </td>
     <td valign="top">
-A boss summoned through the Creaking Heart and Harvest Block. Most attacks do little more than force it to keep splitting, and as its health drops, the number of clones rises, causing its frontal suppression power to scale exponentially. When facing the Pale Lord, trying to tank it head-on is absolutely the dumbest option. Upon death, it reliably drops Moonlight Mirage.
+A boss summoned through the Creaking Heart and Harvest Block. Most attacks do little more than force it to keep splitting, and as its health drops, the number of clones rises, causing its frontal suppression power to scale exponentially. When facing the Pale Lord, trying to tank it head-on is absolutely the dumbest option. Upon death, it reliably drops Moonlit Mirage.
     </td>
   </tr>
 </table>
@@ -70,7 +70,7 @@ A boss summoned through the Creaking Heart and Harvest Block. Most attacks do li
       <img width="220"  alt="sculk_behemoth"  src="image/entity/sculk_behemoth.png" />
     </td>
     <td valign="top">
-鉱石ブロック 9 個、スカルクカタリスト 4 個、スカルクブロック 2 個を召喚構造に組んで呼び出す巨大ボスです。突進、遠距離の音波攻撃、叩きつけ攻撃を切り替えながら戦います。体力が最大値の 50% 未満になると自動回復し、1 回につき最大体力の 2% を回復します。回復の間隔は 40 tick です。周囲のスカルクブロックは必要ありません。火炎が弱点で、火炎ダメージ、または燃焼中・溶岩内で受けるダメージは、防具などの計算前に 5 倍になります。倒すと確定で深淵の暗影をドロップします。
+鉱石ブロック 9 個、スカルクカタリスト 4 個、スカルクブロック 2 個を召喚構造に組んで呼び出す巨大ボスです。突進、遠距離の音波攻撃、叩きつけ攻撃を切り替えながら戦います。体力が最大値の 50% 未満になると自動回復し、1 回につき最大体力の 2% を回復します。回復の間隔は 40 tick です。周囲のスカルクブロックは必要ありません。火炎が弱点で、火炎ダメージ、または燃焼中・溶岩内で受けるダメージは、防具などの計算前に 5 倍になります。倒すと確定で深淵の影をドロップします。
     </td>
   </tr>
 </table>
@@ -83,7 +83,7 @@ A boss summoned through the Creaking Heart and Harvest Block. Most attacks do li
       <img width="220"  alt="pale_lord"  src="image/entity/pale_lord.png" />
     </td>
     <td valign="top">
-クリーキングハートと 収穫ブロックによって呼び出されるボスです。ほとんどの攻撃はむしろ分裂を促進するだけで、体力が減るほど分身の数は増え、正面からの制圧力も指数関数的に高まっていきます。蒼白の領主に対して真正面から受け止めるのは、間違いなく最も愚かな選択です。倒すと確定で月華の幻境をドロップします。
+クリーキングハートと 収穫ブロックによって呼び出されるボスです。ほとんどの攻撃はむしろ分裂を促進するだけで、体力が減るほど分身の数は増え、正面からの制圧力も指数関数的に高まっていきます。蒼白の領主に対して真正面から受け止めるのは、間違いなく最も愚かな選択です。倒すと確定で月光の幻影をドロップします。
     </td>
   </tr>
 </table>
@@ -113,7 +113,7 @@ Un jefe gigante invocado mediante una estructura de 9 Bloque de mineral, 4 Catal
       <img width="220"  alt="pale_lord"  src="image/entity/pale_lord.png" />
     </td>
     <td valign="top">
-Un jefe invocado mediante el Corazón Crujiente y el Bloque de cosecha. La gran mayoría de los ataques solo consiguen que siga dividiéndose; a medida que pierde vida, aumenta el número de copias, y su presión frontal crece de forma exponencial. Frente al Señor Pálido, resistirlo cara a cara es sin duda la opción más estúpida. Al morir, deja siempre Ilusión de Luz Lunar.
+Un jefe invocado mediante el Corazón Crujiente y el Bloque de cosecha. La gran mayoría de los ataques solo consiguen que siga dividiéndose; a medida que pierde vida, aumenta el número de copias, y su presión frontal crece de forma exponencial. Frente al Señor Pálido, resistirlo cara a cara es sin duda la opción más estúpida. Al morir, deja siempre Espejismo Lunar.
     </td>
   </tr>
 </table>
